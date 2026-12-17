@@ -312,9 +312,6 @@ h1, h2, h3, p, dl, dd {
 .side-hero__slide--3 {
   background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
 }
-.side-hero__slide--4 {
-  background: url("../images/tgh_hero_d.jpg") center center / cover no-repeat;
-}
 .side-hero__dots {
   position: absolute;
   left: 50%;

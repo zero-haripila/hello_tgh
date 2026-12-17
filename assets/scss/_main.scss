@@ -284,10 +284,6 @@ h1, h2, h3, p, dl, dd { margin: 0; }
       // 集団走。人物が上に来るよう少し拡大して下寄せ、横はやや右寄せ
       background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
     }
-    &--4 {
-      // 集合写真。人物が横いっぱいに広がるため中央基準
-      background: url("../images/tgh_hero_d.jpg") center center / cover no-repeat;
-    }
   }
   &__dots {
     position: absolute;
