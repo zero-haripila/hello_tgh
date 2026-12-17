@@ -1009,4 +1009,15 @@ h1, h2, h3, p, dl, dd {
   text-decoration: underline;
 }
 
+.venue-list {
+  list-style: none;
+}
+.venue-list li {
+  padding-left: 1em;
+  text-indent: -1em;
+}
+.venue-list li::before {
+  content: "・";
+}
+
 /*# sourceMappingURL=style.css.map */

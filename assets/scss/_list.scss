@@ -52,3 +52,17 @@
     &:hover { color: $coral-deep; text-decoration: underline; }
   }
 }
+
+// --- 練習会の開催場所リスト ---
+.venue-list {
+  list-style: none;
+
+  li {
+    padding-left: 1em;
+    text-indent: -1em;
+
+    &::before {
+      content: "・";
+    }
+  }
+}
