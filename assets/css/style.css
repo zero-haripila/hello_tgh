@@ -800,14 +800,77 @@ h1, h2, h3, p, dl, dd {
   line-height: 1.7;
 }
 
-.marker {
-  background: linear-gradient(transparent 62%, rgba(217, 242, 79, 0.65) 62%);
+[data-marker] {
+  font-size: 1rem;
+  color: var(--c0b);
+  font-weight: bold;
+  background: linear-gradient(rgba(204, 204, 204, 0) 30%, var(--c10d) 90%);
 }
-.marker--coral {
-  background: linear-gradient(transparent 62%, rgba(255, 90, 46, 0.35) 62%);
+[data-marker][data-marker=a1] {
+  background: var(--marker_a1);
 }
-.marker--teal {
-  background: linear-gradient(transparent 62%, rgba(0, 122, 122, 0.25) 62%);
+[data-marker][data-marker=a2] {
+  background: var(--marker_a2);
+}
+[data-marker][data-marker=a3] {
+  background: var(--marker_a3);
+}
+[data-marker][data-marker=a4] {
+  background: var(--marker_a4);
+}
+[data-marker][data-marker=a4b] {
+  background: var(--marker_a4b);
+}
+[data-marker][data-marker=a5] {
+  background: var(--marker_a5);
+}
+[data-marker][data-marker=a5b] {
+  background: var(--marker_a5b);
+}
+[data-marker][data-marker=b1] {
+  background: var(--marker_b1);
+}
+[data-marker][data-marker=b2] {
+  background: var(--marker_b2);
+}
+[data-marker][data-marker=b3] {
+  background: var(--marker_b3);
+}
+[data-marker][data-marker=b4] {
+  background: var(--marker_b4);
+}
+[data-marker][data-marker=b4b] {
+  background: var(--marker_b4b);
+}
+[data-marker][data-marker=b5] {
+  background: var(--marker_b5);
+}
+[data-marker][data-marker=b5b] {
+  background: var(--marker_b5b);
+}
+[data-marker][data-marker=d1] {
+  background: var(--marker_d1);
+}
+[data-marker][data-marker=d2] {
+  background: var(--marker_d2);
+}
+[data-marker][data-marker=d3] {
+  background: var(--marker_d3);
+}
+[data-marker][data-marker=d4] {
+  background: var(--marker_d4);
+}
+[data-marker][data-marker=d4b] {
+  background: var(--marker_d4b);
+}
+[data-marker][data-marker=d5] {
+  background: var(--marker_d5);
+}
+[data-marker][data-marker=d5b] {
+  background: var(--marker_d5b);
+}
+[data-marker][data-marker=d7] {
+  background: var(--marker_d7);
 }
 
 .nav-list a {
