@@ -43,35 +43,66 @@
   }
 }
 
-// 蛍光マーカー（data属性で指定。例：<span data-marker="a1">テキスト</span>）
-[data-marker] {
+// 蛍光マーカー（data属性で指定。例：<span data-marker="a" data-color="a1">テキスト</span>）
+// a：太いマーカー／b：細いマーカー／c：文字色のみ／d：下線マーカー
+[data-marker="a"] {
   font-size: 1rem;
   color: var(--c0b);
   font-weight: bold;
   background: linear-gradient(rgba(204, 204, 204, 0) 30%, var(--c10d) 90%);
 
-  &[data-marker="a1"] { background: var(--marker_a1); }
-  &[data-marker="a2"] { background: var(--marker_a2); }
-  &[data-marker="a3"] { background: var(--marker_a3); }
-  &[data-marker="a4"] { background: var(--marker_a4); }
-  &[data-marker="a4b"] { background: var(--marker_a4b); }
-  &[data-marker="a5"] { background: var(--marker_a5); }
-  &[data-marker="a5b"] { background: var(--marker_a5b); }
+  &[data-color="a1"] { background: var(--marker_a1); }
+  &[data-color="a2"] { background: var(--marker_a2); }
+  &[data-color="a3"] { background: var(--marker_a3); }
+  &[data-color="a4"] { background: var(--marker_a4); }
+  &[data-color="a4b"] { background: var(--marker_a4b); }
+  &[data-color="a5"] { background: var(--marker_a5); }
+  &[data-color="a5b"] { background: var(--marker_a5b); }
+}
 
-  &[data-marker="b1"] { background: var(--marker_b1); }
-  &[data-marker="b2"] { background: var(--marker_b2); }
-  &[data-marker="b3"] { background: var(--marker_b3); }
-  &[data-marker="b4"] { background: var(--marker_b4); }
-  &[data-marker="b4b"] { background: var(--marker_b4b); }
-  &[data-marker="b5"] { background: var(--marker_b5); }
-  &[data-marker="b5b"] { background: var(--marker_b5b); }
+[data-marker="b"] {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--c0b);
+  background: linear-gradient(rgba(204, 204, 204, 0) 70%, var(--c10d) 90%);
 
-  &[data-marker="d1"] { background: var(--marker_d1); }
-  &[data-marker="d2"] { background: var(--marker_d2); }
-  &[data-marker="d3"] { background: var(--marker_d3); }
-  &[data-marker="d4"] { background: var(--marker_d4); }
-  &[data-marker="d4b"] { background: var(--marker_d4b); }
-  &[data-marker="d5"] { background: var(--marker_d5); }
-  &[data-marker="d5b"] { background: var(--marker_d5b); }
-  &[data-marker="d7"] { background: var(--marker_d7); }
+  &[data-color="b1"] { background: var(--marker_b1); }
+  &[data-color="b2"] { background: var(--marker_b2); }
+  &[data-color="b3"] { background: var(--marker_b3); }
+  &[data-color="b4"] { background: var(--marker_b4); }
+  &[data-color="b4b"] { background: var(--marker_b4b); }
+  &[data-color="b5"] { background: var(--marker_b5); }
+  &[data-color="b5b"] { background: var(--marker_b5b); }
+}
+
+[data-marker="c"] {
+  color: var(--c0);
+  font-weight: bold;
+
+  &[data-color="c0c"] { color: var(--c0c); }
+  &[data-color="c1"] { color: var(--c1); }
+  &[data-color="c2"] { color: var(--c2); }
+  &[data-color="c2b"] { color: var(--c2b); }
+  &[data-color="c2c"] { color: var(--c2c); }
+  &[data-color="c3"] { color: var(--c3); }
+  &[data-color="c4"] { color: var(--c4); }
+  &[data-color="c4b"] { color: var(--c4b); }
+  &[data-color="c5"] { color: var(--c5); }
+  &[data-color="c5b"] { color: var(--c5b); }
+  &[data-color="c10"] { color: var(--c10); }
+}
+
+[data-marker="d"] {
+  color: var(--c0);
+  font-weight: bold;
+  background: linear-gradient(rgba(51, 51, 51, 0) 95%, var(--c0) 30%);
+
+  &[data-color="c1"] { color: var(--c1); background: var(--marker_d1); }
+  &[data-color="c2"] { color: var(--c2); background: var(--marker_d2); }
+  &[data-color="c3"] { color: var(--c3); background: var(--marker_d3); }
+  &[data-color="c4"] { color: var(--c4); background: var(--marker_d4); }
+  &[data-color="c4b"] { color: var(--c4b); background: var(--marker_d4b); }
+  &[data-color="c5"] { color: var(--c5); background: var(--marker_d5); }
+  &[data-color="c5b"] { color: var(--c5b); background: var(--marker_d5b); }
+  &[data-color="c7"] { color: var(--c7); background: var(--marker_d7); }
 }
