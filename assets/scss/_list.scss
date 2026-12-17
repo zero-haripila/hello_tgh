@@ -1,0 +1,54 @@
+// ============================================
+// リスト装飾（ナビリスト・お知らせリスト）
+// ============================================
+
+@use "custom" as *;
+
+// --- ナビリスト共通 ---
+.nav-list {
+  a {
+    display: block;
+    padding: 13px 4px;
+    border-bottom: 1px solid $line;
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.15s ease, padding-left 0.15s ease;
+
+    &:hover { color: $coral-deep; padding-left: 10px; }
+  }
+  &__en {
+    display: block;
+    font-family: $font-en;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: $coral-deep;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+}
+
+// --- インフォメーション ---
+.info-list {
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 15px 2px;
+    border-bottom: 1px solid $line;
+
+    &:first-child { border-top: 1px solid $line; }
+  }
+  time {
+    font-family: $font-en;
+    letter-spacing: 0.08em;
+    color: $purple-deep;
+  }
+  a {
+    flex: 1 1 100%;
+    font-weight: 500;
+    text-decoration: none;
+    &:hover { color: $coral-deep; text-decoration: underline; }
+  }
+}

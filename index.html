@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TopGear広島｜広島のランニングクラブ</title>
+  <meta name="description" content="広島のランニングクラブ「TopGear広島」。走ることを楽しむ、土曜・水曜の定期練習会を開催しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- スマホ用ナビボタン：丸形・半透明で右上に固定（768px以上では非表示） -->
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="メニューを開く">
+    <span class="nav-toggle__line"></span>
+    <span class="nav-toggle__line"></span>
+  </button>
+
+  <!-- スマホ用ナビ（スライド表示） -->
+  <div class="nav-overlay" hidden></div>
+  <nav class="mobile-nav" aria-label="サイトメニュー" aria-hidden="true">
+    <div class="mobile-nav__head">
+      <img src="assets/images/logo_tgh.svg" alt="TopGear広島" width="210" height="34">
+    </div>
+    <ul class="nav-list">
+      <li><a href="index.html"><span class="nav-list__en">TOP</span>トップページ</a></li>
+      <li><a href="guide.html"><span class="nav-list__en">GUIDE</span>ガイドページ</a></li>
+      <li><a href="run_club.html"><span class="nav-list__en">ABOUT</span>ランニングクラブの紹介</a></li>
+      <li><a href="report.html"><span class="nav-list__en">REPORT</span>レポート活動報告</a></li>
+      <li><a href="schedule.html"><span class="nav-list__en">SCHEDULE</span>スケジュール</a></li>
+      <li><a href="blog.html"><span class="nav-list__en">BLOG</span>TopGear広島ブログ</a></li>
+    </ul>
+    <div class="mobile-nav__cta">
+      <a class="btn btn--coral js-to-contact" href="#">体験参加・お問い合わせ</a>
+    </div>
+    <div class="mobile-nav__sns">
+      <a class="sns-icon" href="#" rel="noopener" aria-label="LINE">
+        <img src="assets/images/icon_line.png" alt="" width="40" height="40">
+      </a>
+      <a class="sns-icon" href="#" rel="noopener" aria-label="Instagram">
+        <img src="assets/images/icon_instagram.png" alt="" width="40" height="40">
+      </a>
+      <a class="sns-icon" href="#" rel="noopener" aria-label="Facebook">
+        <img src="assets/images/icon_facebook.png" alt="" width="40" height="40">
+      </a>
+      <a class="sns-icon" href="#" rel="noopener" aria-label="X">
+        <img src="assets/images/icon_x.png" alt="" width="40" height="40">
+      </a>
+    </div>
+    <p class="mobile-nav__copy">© 2026 TopGear広島</p>
+  </nav>
+
+  <div class="layout">
+
+    <!-- 左カラム：ヒーロー（1024px以上で表示） -->
+    <aside class="side-hero">
+      <div class="side-hero__slides" role="img" aria-label="ヒーロー画像スライドショー（4枚を自動切り替え）">
+        <div class="side-hero__slide side-hero__slide--1 is-active"></div>
+        <div class="side-hero__slide side-hero__slide--2"></div>
+        <div class="side-hero__slide side-hero__slide--3"></div>
+        <div class="side-hero__slide side-hero__slide--4"></div>
+      </div>
+      <p class="side-hero__en">RUNNING CLUB HIROSHIMA</p>
+      <div class="side-hero__dots" aria-hidden="true">
+        <span class="is-active"></span><span></span><span></span><span></span>
+      </div>
+    </aside>
+
+    <!-- 中央カラム：メインコンテンツ -->
+    <main class="main">
+
+      <!-- ヒーロー -->
+      <section class="hero">
+        <div class="hero__visual">
+          <div class="hero__top">
+            <a class="hero__logo" href="index.html" aria-label="TopGear広島 トップページ">
+              <img src="assets/images/logo_tgh.svg" alt="TopGear広島" width="210" height="34">
+            </a>
+          </div>
+          <div class="hero__copy">
+            <p class="hero__en">RUNNING CLUB HIROSHIMA</p>
+            <h1 class="hero__catch">広島を、<br>トップギアで走ろう。</h1>
+            <p class="hero__sub">走ることを楽しむ</p>
+          </div>
+        </div>
+        <div class="hero__lead">
+          <p>一人では続かないランニングも、仲間となら楽しく続けられる。TopGear広島は、初心者から大会を目指す方まで一緒に走る、広島のランニングクラブです。</p>
+          <div class="hero__actions">
+            <a class="btn btn--coral js-to-contact" href="#">体験参加する</a>
+            <a class="btn btn--outline" href="schedule.html">練習スケジュールを見る</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 定期練習会の告知 -->
+      <section class="section practice">
+        <p class="section__en">PRACTICE</p>
+        <h2 class="section__title">定期練習会</h2>
+
+        <article class="practice-card">
+          <div class="practice-card__head">
+            <h3><span class="practice-card__num">01</span>土曜練習会</h3>
+            <span class="badge">初心者歓迎</span>
+          </div>
+          <div class="practice-card__visual practice-card__visual--sat" role="img" aria-label="土曜練習会の練習コース"></div>
+          <dl class="practice-card__detail">
+            <div><dt>日時</dt><dd>毎週土曜 7:00〜9:00（ダミー）</dd></div>
+            <div><dt>集合</dt><dd>○○公園 正面広場（ダミー）</dd></div>
+            <div><dt>内容</dt><dd>ロング走・ペース走など、レベル別グループで走ります（ダミー）</dd></div>
+          </dl>
+          <a class="btn btn--outline practice-card__link" href="schedule.html">▶ 練習メニュー・スケジュールを見る</a>
+        </article>
+
+        <article class="practice-card">
+          <div class="practice-card__head">
+            <h3><span class="practice-card__num">02</span>水曜練習会</h3>
+            <span class="badge badge--purple">平日夜</span>
+          </div>
+          <div class="practice-card__visual practice-card__visual--night" role="img" aria-label="水曜練習会の夜の練習コース"></div>
+          <dl class="practice-card__detail">
+            <div><dt>日時</dt><dd>毎週水曜 19:00〜20:30（ダミー）</dd></div>
+            <div><dt>集合</dt><dd>○○陸上競技場 入口前（ダミー）</dd></div>
+            <div><dt>内容</dt><dd>インターバル走・ビルドアップ走など（ダミー）</dd></div>
+          </dl>
+          <a class="btn btn--outline practice-card__link" href="schedule.html">▶ 練習メニュー・スケジュールを見る</a>
+        </article>
+      </section>
+
+      <!-- インフォメーション -->
+      <section class="section information">
+        <p class="section__en">INFORMATION</p>
+        <h2 class="section__title">お知らせ</h2>
+        <ul class="info-list">
+          <li>
+            <time datetime="2026-12-20">2026.12.20</time>
+            <span class="info-list__tag">イベント</span>
+            <a href="report.html">年末ロング走イベントのお知らせ（ダミー）</a>
+          </li>
+          <li>
+            <time datetime="2026-12-16">2026.12.16</time>
+            <span class="info-list__tag">練習会</span>
+            <a href="schedule.html">年末年始の練習スケジュールについて（ダミー）</a>
+          </li>
+          <li>
+            <time datetime="2026-12-10">2026.12.10</time>
+            <span class="info-list__tag">募集</span>
+            <a href="guide.html">体験参加の受付を開始しました（ダミー）</a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- CTA -->
+      <section class="section cta">
+        <p class="section__en">CONTACT</p>
+        <h2 class="section__title">まずは体験参加から</h2>
+        <div class="cta__visual" role="img" aria-label="体験参加の様子"></div>
+        <p class="cta__lead">見学だけでも大丈夫です。気になることがあれば、お気軽にご連絡ください。</p>
+        <div class="cta__actions">
+          <a class="btn btn--coral" href="#">問い合わせフォーム</a>
+          <a class="btn btn--outline" href="tel:0000000000">電話 000-0000-0000（ダミー）</a>
+        </div>
+      </section>
+
+      <!-- フッター -->
+      <footer class="site-footer">
+        <p class="site-footer__logo"><img src="assets/images/logo_tgh.svg" alt="TopGear広島" width="168" height="27"></p>
+        <div class="site-footer__info">
+          <h3 class="site-footer__title">TopGear広島 ランニングクラブ</h3>
+          <p class="site-footer__office">もりなが鍼灸整骨院 RunTree（※事務局）</p>
+          <address class="site-footer__address">
+            広島県広島市西区三滝町10-7　吉村ビル・1F<br>
+            TEL：xxx-xxx-xxxx　携帯：xxx-xxxx-xxxx<br>
+            営業日：不定休 / 営業時間 10:00～20:00
+          </address>
+        </div>
+        <p class="site-footer__copy">© 2026 TopGear広島</p>
+      </footer>
+
+    </main>
+
+    <!-- 右カラム：ナビゲーション（768px以上で表示） -->
+    <aside class="side-nav">
+      <nav aria-label="サイトメニュー">
+        <ul class="nav-list nav-list--side">
+          <li><a href="index.html">トップページ</a></li>
+          <li><a href="guide.html">ガイドページ</a></li>
+          <li><a href="run_club.html">ランニングクラブの紹介</a></li>
+          <li><a href="report.html">レポート活動報告</a></li>
+          <li><a href="schedule.html">スケジュール</a></li>
+          <li><a href="blog.html">TopGear広島ブログ</a></li>
+        </ul>
+      </nav>
+      <div class="side-nav__cta">
+        <a class="btn btn--coral js-to-contact" href="#">体験参加・お問い合わせ</a>
+      </div>
+      <div class="side-nav__sns">
+        <a class="sns-icon" href="#" rel="noopener" aria-label="LINE">
+          <img src="assets/images/icon_line.png" alt="" width="40" height="40">
+        </a>
+        <a class="sns-icon" href="#" rel="noopener" aria-label="Instagram">
+          <img src="assets/images/icon_instagram.png" alt="" width="40" height="40">
+        </a>
+        <a class="sns-icon" href="#" rel="noopener" aria-label="Facebook">
+          <img src="assets/images/icon_facebook.png" alt="" width="40" height="40">
+        </a>
+        <a class="sns-icon" href="#" rel="noopener" aria-label="X">
+          <img src="assets/images/icon_x.png" alt="" width="40" height="40">
+        </a>
+      </div>
+      <p class="side-nav__copy">© 2026 TopGear広島</p>
+    </aside>
+
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

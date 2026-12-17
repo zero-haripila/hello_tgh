@@ -1,0 +1,536 @@
+// ============================================
+// 基本構造指定（ベース・レイアウト・各カラム／セクションの構造）
+// ============================================
+
+@use "custom" as *;
+
+// --- ベース ---
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: $font-body;
+  font-size: 15px;
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+  color: $text;
+  // 基本ベース背景色 #EBEBEB にノイズを重ねる（前面オーバーレイではない）
+  background: $base url("../images/bg-noise-light.png") repeat;
+  background-size: 128px 128px;
+  -webkit-font-smoothing: antialiased;
+
+  @include md { font-size: 16px; }
+}
+
+img { max-width: 100%; height: auto; vertical-align: middle; }
+a { color: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+
+:focus-visible {
+  outline: 3px solid $volt-deep;
+  outline-offset: 2px;
+}
+
+.section { scroll-margin-top: 20px; }
+@include md { .section { scroll-margin-top: 24px; } }
+
+// --- ボタン ---
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  text-align: center;
+  transition: transform 0.15s ease;
+
+  &:hover { transform: translateY(-2px); }
+
+  &--volt {
+    background: $volt;
+    color: $ink;
+  }
+  &--coral {
+    background: $coral-deep;
+    color: $white;
+  }
+  &--line { background: $line-green; color: $white; }
+  &--facebook { background: $facebook-blue; color: $white; }
+  &--outline {
+    background: $white;
+    color: $purple-deep;
+    border: 2px solid $purple-deep;
+  }
+  &--outline-light {
+    background: transparent;
+    color: $white;
+    border: 2px solid rgba($white, 0.7);
+  }
+}
+
+// --- SNS公式アイコン（形は改変しない） ---
+.sns-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  transition: transform 0.15s ease;
+
+  img, svg { display: block; width: 100%; height: 100%; object-fit: contain; }
+  &:hover { transform: translateY(-3px); }
+}
+
+// --- スマホ用ナビボタン（丸形・半透明・右上固定） ---
+.nav-toggle {
+  position: fixed;
+  top: calc(10px + env(safe-area-inset-top)); // ナビ内ロゴと中心の高さを合わせる
+  right: 16px;
+  z-index: 130; // ナビ（120）より前面に置き、バツ印のまま閉じられるようにする
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: rgba($coral, 0.5); // オレンジの半透明
+  border: 1px solid rgba($white, 0.35);
+  border-radius: 50%;
+  cursor: pointer;
+
+  &__line {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: $white;
+    border-radius: 2px;
+    transition: transform 0.3s ease;
+  }
+
+  // 開いたら2本線をバツ印に変形
+  &.is-open {
+    .nav-toggle__line {
+      &:first-child { transform: translateY(4px) rotate(45deg); }
+      &:last-child { transform: translateY(-4px) rotate(-45deg); }
+    }
+  }
+
+  @media (max-height: 760px) {
+    top: calc(6px + env(safe-area-inset-top));
+  }
+
+  @include md { display: none; }
+}
+
+// --- スマホ用ナビ（上から降りてくる） ---
+// ウインドウから下位は明度を若干トーンダウンする（ぼかしはしない）
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background: rgba($black, 0.18);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+
+  &.is-open { opacity: 1; }
+
+  @include md { display: none; }
+}
+
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  // 横幅いっぱい・余白なし、高さは内部要素に準拠して上から降りてくる
+  width: 100%;
+  max-height: 100dvh;
+  // 上部はナビボタン（top:10px＋セーフエリア）とロゴの中心が合う位置
+  padding: calc(10px + env(safe-area-inset-top)) 24px 48px;
+  background: $cream;
+  border-radius: 0 0 50% 50% / 0 0 40px 40px; // 下部を湾曲させる
+  box-shadow: 0 12px 32px rgba($black, 0.18);
+  overflow-y: auto;
+  transform: translateY(-105%);
+  // 閉じている間はキーボードフォーカスも入らないようにする
+  visibility: hidden;
+  transition: transform 0.35s ease, visibility 0s linear 0.35s;
+
+  &.is-open {
+    transform: translateY(0);
+    visibility: visible;
+    transition: transform 0.35s ease, visibility 0s;
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px; // ナビボタンと同じ高さでロゴを中央に
+    margin-bottom: 24px;
+    padding-right: 72px; // 前面の丸型アイコンと重ならないように
+  }
+  &__cta {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  &__sns {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 40px;
+  }
+
+  // 通常時の内容高さは約740pxあるため、高さ760px以下の画面では余白を詰め、
+  // SNSアイコンとコピーライトがスクロールなしで下部に見えるようにする
+  @media (max-height: 760px) {
+    padding-top: calc(6px + env(safe-area-inset-top));
+
+    &__head { margin-bottom: 16px; }
+    .nav-list a { padding-top: 9px; padding-bottom: 9px; }
+    &__cta { margin-top: 20px; }
+    &__sns { padding-top: 24px; }
+  }
+
+  @include md { display: none; }
+}
+
+// --- レイアウト ---
+// 参考サイト（GLOBAL WORK ライトウォーム特設LP）準拠：
+// 左右カラムにメインカラムを挟む3カラム。上下・外周に余白は設けず全高、
+// 左カラム右側と右カラム左側にのみ20pxの余白（基本ベース色 #EBEBEB が見える溝）を取る
+.layout {
+  @include md {
+    display: grid;
+    grid-template-columns: minmax(0, 600px) 248px;
+    justify-content: center;
+    column-gap: 20px;
+  }
+  @include lg {
+    // 右カラムはナビに必要な幅で固定し、余った幅は左ヒーローへ回す
+    grid-template-columns: minmax(0, 1fr) 420px 280px;
+  }
+  @include xl {
+    // 例）1280px時：左520px＋余白20px＋中央420px＋余白20px＋右300px
+    grid-template-columns: minmax(0, 1fr) 420px 300px;
+  }
+}
+
+.main {
+  min-width: 0;
+  // 背景は付けない。bodyの #EBEBEB＋ノイズをそのまま透かし、
+  // カラム間の20pxの溝と中央メインでノイズのタイル位置を連続させる
+  // （.mainにも同じ背景を付けると開始位置のずれで継ぎ目が出る）
+}
+
+// --- 左カラム：ヒーロー（1024px以上） ---
+.side-hero {
+  display: none;
+
+  @include lg {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100dvh;
+    padding: 48px 40px;
+    color: $white;
+    overflow: hidden;
+  }
+  @include lg {
+    background:
+      repeating-linear-gradient(115deg, transparent 0 46px, rgba($white, 0.05) 46px 48px),
+      linear-gradient(160deg, $purple-vivid 0%, $purple-deep 45%, $black 100%);
+  }
+
+  // ヒーロー画像4枚の自動切り替え（クロスフェード）
+  &__slides {
+    position: absolute;
+    inset: 0;
+  }
+  &__slide {
+    position: absolute;
+    inset: 0;
+    padding: 48px 40px;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+
+    &.is-active { opacity: 1; }
+
+    &--1 {
+      // ランナーは画像右側（x約72〜86%）にいるため88%で全身を収める（72%だと右半分が切れる）
+      background: url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+    }
+    &--2 {
+      // 4人は画像のx約52〜93%にいる。82%では1024px表示（左284px）で左端の1人が消え、
+      // 1280px表示（左520px）でも右端のランナーが切れるため、1枚目と同じ88%に寄せる
+      background: url("../images/tgh_hero_a.jpg") 88% center / cover no-repeat;
+    }
+    &--3 {
+      // 集団走。人物が上に来るよう少し拡大して下寄せ、横はやや右寄せ
+      background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
+    }
+    &--4 {
+      // 集合写真。人物が横いっぱいに広がるため中央基準
+      background: url("../images/tgh_hero_d.jpg") center center / cover no-repeat;
+    }
+  }
+  &__dots {
+    position: absolute;
+    left: 50%;
+    bottom: 28px; // 右カラム・フッターのコピーライト下端（28px）と揃える
+    z-index: 1;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+
+    span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(#fff, 0.45);
+      // 明るい路面の上でも白い点が最低限分かるよう、薄い影だけ付ける
+      box-shadow: 0 1px 6px rgba($black, 0.35);
+      transition: background 0.3s ease;
+
+      &.is-active { background: #fff; }
+    }
+  }
+}
+
+// --- 右カラム：ロゴ＋ナビ（768px以上） ---
+.side-nav {
+  display: none;
+
+  @include md {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    padding: 36px 28px 28px;
+    background: #fff;
+    overflow-y: auto;
+  }
+  @include lg { padding: 40px 28px 28px; }
+  @include xl { padding: 44px 32px 28px; }
+
+  .nav-list a {
+    color: $ink;
+    font-weight: 700;
+    border-bottom-color: $line;
+    &:hover { color: $coral-deep; }
+  }
+  &__cta {
+    display: grid;
+    gap: 12px;
+    margin-top: 32px;
+  }
+  &__sns {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: auto;
+    padding-top: 40px;
+  }
+}
+
+// --- ヒーロー（中央メイン） ---
+.hero {
+  &__visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 62svh;
+    margin: 0;
+    padding: 24px 22px 30px;
+
+    // スマホではロゴの中心をナビボタン（中心34px）に合わせ、
+    // ナビを開いたときもロゴが跳ねないようにする
+    @media (max-width: 767px) {
+      padding-top: calc(10px + env(safe-area-inset-top));
+    }
+    @media (max-width: 767px) and (max-height: 760px) {
+      padding-top: calc(6px + env(safe-area-inset-top));
+    }
+    border-radius: 0;
+    color: $ink;
+    overflow: hidden;
+    // coverだと縦方向に余りが出ず位置指定が効かない（空が半分を占める）ため、
+    // 左スライド3枚目と同じく少し拡大して下寄せし、人物を上に持ってくる
+    background:
+      linear-gradient(180deg, rgba($cream, 0) 42%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
+      url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
+
+    // スマホ横向きなど横に長い表示では拡大分でも横幅が足りなくなるためcoverに戻す
+    // （その場合は縦に余りが出るので下寄せで人物は上に来る）
+    @media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
+      background:
+        linear-gradient(180deg, rgba($cream, 0) 42%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
+        url("../images/tgh_hero_e.jpg") 65% 100% / cover no-repeat;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      bottom: -60px;
+      width: 220px;
+      height: 220px;
+      border: 3px solid rgba($purple-deep, 0.35);
+      border-radius: 50%;
+    }
+  }
+  &__top {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding-right: 72px; // 右上固定のナビボタンと重ならないように
+
+    @include md { padding-right: 0; }
+  }
+  &__logo {
+    display: flex;
+    align-items: center;
+    min-height: 48px; // ナビボタンと同じ高さでロゴを中央に
+
+  }
+  &__copy { position: relative; z-index: 1; }
+  &__lead {
+    padding: 12px 22px 8px;
+
+    p { margin-bottom: 22px; }
+  }
+  &__actions {
+    display: grid;
+    gap: 12px;
+  }
+}
+
+// --- セクション共通 ---
+.section {
+  padding: 40px 20px;
+
+  // 定期練習会（土曜・水曜）は左右padding 10px
+  &.practice {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+// --- 定期練習会 ---
+.practice-card {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: $white;
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px 20px 14px;
+
+  }
+  &__visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    margin: 0 16px;
+    border-radius: 6px;
+    background: linear-gradient(140deg, $volt 0%, #ffc93d 100%);
+
+    .dummy-label { color: $purple-deep; border-color: rgba($purple-deep, 0.6); }
+
+    &--sat {
+      background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
+    }
+    &--night {
+      background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
+    }
+  }
+  &__detail {
+    padding: 18px 20px 8px;
+
+    div {
+      display: flex;
+      gap: 14px;
+      padding: 7px 0;
+      border-bottom: 1px dashed $line;
+      &:last-child { border-bottom: none; }
+    }
+  }
+  &__link {
+    margin: 10px 20px 20px;
+    color: $coral-deep;
+    border-color: $coral;
+  }
+}
+
+// --- インフォメーション ---
+.information { background: $white; }
+
+// --- CTA ---
+.cta {
+  color: $text;
+  background: #fff;
+
+  .section__title { margin-bottom: 14px; }
+  &__visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    margin-bottom: 26px;
+    border-radius: 6px;
+    background: url("../images/rc_kouikikouen_d.jpg") center 42% / cover no-repeat;
+  }
+  &__lead { margin-bottom: 26px; }
+  &__actions {
+    display: grid;
+    gap: 12px;
+  }
+}
+
+// --- フッター ---
+.site-footer {
+  padding: 44px 20px calc(28px + env(safe-area-inset-bottom)); // コピーライト下端を左右カラム最下段と揃える
+  background: #fff;
+  color: $text;
+  text-align: left;
+  font-size: 14px;
+
+  // 住所などのブロックは中央に置き、中のテキストは左揃え
+  &__info {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: left;
+  }
+}
+
+// --- 動きを抑える設定への配慮 ---
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
