@@ -534,7 +534,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 // セクション区切り線（既定：薄いグレーの破線、幅80%）
 .section-divider {
   width: 80%;
-  margin: 0 auto;
+  margin: 32px auto;
   border: none;
   border-top: 1px dashed var(--c10d);
 
