@@ -633,6 +633,40 @@ h1, h2, h3, p, dl, dd {
   border: none;
   border-top: 1px dashed var(--c10d);
 }
+.section-divider--dotted {
+  border-top-style: dotted;
+}
+.section-divider--solid {
+  border-top-style: solid;
+}
+.section-divider--double {
+  border-top: 3px double var(--c10d);
+}
+.section-divider--fade {
+  height: 1px;
+  border-top: none;
+  background: linear-gradient(to right, transparent, var(--c10c), transparent);
+}
+.section-divider--dot {
+  position: relative;
+  overflow: visible;
+}
+.section-divider--dot::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--c10c);
+  transform: translate(-50%, -50%);
+}
+.section-divider--accent {
+  width: 56px;
+  border-top: 3px solid var(--c4);
+  border-radius: 999px;
+}
 
 .text-link {
   color: #432c7a;

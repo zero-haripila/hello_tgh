@@ -531,10 +531,57 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   *, *::before, *::after { transition: none !important; }
 }
 
-// セクション区切り線（薄いグレーの破線、幅80%）
+// セクション区切り線（既定：薄いグレーの破線、幅80%）
 .section-divider {
   width: 80%;
   margin: 0 auto;
   border: none;
   border-top: 1px dashed var(--c10d);
+
+  // 点線
+  &--dotted {
+    border-top-style: dotted;
+  }
+
+  // 実線（細い）
+  &--solid {
+    border-top-style: solid;
+  }
+
+  // 二重線
+  &--double {
+    border-top: 3px double var(--c10d);
+  }
+
+  // 両端が消えるグラデーション線
+  &--fade {
+    height: 1px;
+    border-top: none;
+    background: linear-gradient(to right, transparent, var(--c10c), transparent);
+  }
+
+  // 中央に点を置く装飾線
+  &--dot {
+    position: relative;
+    overflow: visible;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--c10c);
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  // 短い太線（アクセント）
+  &--accent {
+    width: 56px;
+    border-top: 3px solid var(--c4);
+    border-radius: 999px;
+  }
 }
