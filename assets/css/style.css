@@ -1,3 +1,69 @@
+:root {
+  --c0: #333333;
+  --c0b: #666666;
+  --c0c: #999999;
+  --c0d: #444444;
+  --c0e: #3F3832;
+  --c0z: rgba(255, 255, 255, 0.1);
+  --c1: #f03e3e;
+  --c1b: #FA7878;
+  --c1c: #FFC9C9;
+  --c1d: #FFF4F4;
+  --c2: #2f9e44;
+  --c2b: #4caf50;
+  --c2c: #176C38;
+  --c2d: #8BE999;
+  --c2e: #D8F5A2;
+  --c2f: #D3E8D5;
+  --c2g: #EFF7EF;
+  --c3: #228be6;
+  --c3b: #a5d8ff;
+  --c3c: #F5FAFF;
+  --c3d: #4834d4;
+  --c4: #FD8345;
+  --c4b: #96600D;
+  --c4c: #E5AA43;
+  --c4d: #FFF7E8;
+  --c4e: #F8BD0A;
+  --c4f: #FFFF99;
+  --c5: #9F5DC5;
+  --c5b: #9FA2F7;
+  --c5c: #4B0082;
+  --c6: #00A0B0;
+  --c6b: #55BFCA;
+  --c7: #e95295;
+  --c7b: #EED2E1;
+  --c10: #ffffff;
+  --c10b: #eeeeee;
+  --c10c: #dddddd;
+  --c10d: #cccccc;
+  --c10e: #F5F5F5;
+  --c10f: #F4F7F6;
+  --c10g: #FCFCFC;
+  --marker_a1: linear-gradient(rgba(255, 201, 201, 0) 30%, #ffc9c9 90%);
+  --marker_a2: linear-gradient(rgba(216, 245, 162, 0) 30%, #d8f5a2 90%);
+  --marker_a3: linear-gradient(rgba(165, 216, 255, 0) 30%, #a5d8ff 90%);
+  --marker_a4: linear-gradient(rgba(255, 224, 102, 0) 30%, #ffe066 90%);
+  --marker_a4b: linear-gradient(rgba(255, 255, 102, 0) 30%, #FFFF66 90%);
+  --marker_a5: linear-gradient(rgba(227, 209, 252, 0) 30%, #E3D1FC 90%);
+  --marker_a5b: linear-gradient(rgba(159, 162, 247, 0) 30%, #9FA2F7 90%);
+  --marker_b1: linear-gradient(rgba(255, 201, 201, 0) 60%, #ffc9c9 90%);
+  --marker_b2: linear-gradient(rgba(216, 245, 162, 0) 60%, #d8f5a2 90%);
+  --marker_b3: linear-gradient(rgba(165, 216, 255, 0) 60%, #a5d8ff 90%);
+  --marker_b4: linear-gradient(rgba(255, 224, 102, 0) 60%, #ffe066 90%);
+  --marker_b4b: linear-gradient(rgba(255, 255, 102, 0) 60%, #FFFF66 90%);
+  --marker_b5: linear-gradient(rgba(227, 209, 252, 0) 50%, #E3D1FC 90%);
+  --marker_b5b: linear-gradient(rgba(159, 162, 247, 0) 65%, #9FA2F7 90%);
+  --marker_d1: linear-gradient(rgba(249, 99, 105, 0) 95%, #f03e3e 30%);
+  --marker_d2: linear-gradient(rgba(47, 158, 68, 0) 95%, #2f9e44 30%);
+  --marker_d3: linear-gradient(rgba(34, 139, 230, 0) 95%, #228be6 30%);
+  --marker_d4: linear-gradient(rgba(112, 116, 243, 0) 95%, #FD8345 30%);
+  --marker_d4b: linear-gradient(rgba(249, 155, 76, 0) 95%, #F8BD0A 30%);
+  --marker_d5: linear-gradient(rgba(112, 116, 243, 0) 95%, #9F5DC5 30%);
+  --marker_d5b: linear-gradient(rgba(112, 116, 243, 0) 95%, #00A0B0 30%);
+  --marker_d7: linear-gradient(rgba(232, 67, 147, 0) 95%, #e84393 30%);
+}
+
 *,
 *::before,
 *::after {
