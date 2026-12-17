@@ -627,6 +627,13 @@ h1, h2, h3, p, dl, dd {
     transition: none !important;
   }
 }
+.section-divider {
+  width: 80%;
+  margin: 0 auto;
+  border: none;
+  border-top: 1px dashed var(--c10d);
+}
+
 .text-link {
   color: #432c7a;
   font-weight: 700;
