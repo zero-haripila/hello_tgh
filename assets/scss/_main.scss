@@ -531,57 +531,28 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   *, *::before, *::after { transition: none !important; }
 }
 
-// セクション区切り線（既定：薄いグレーの破線、幅80%）
-.section-divider {
-  width: 80%;
-  margin: 32px auto;
-  border: none;
-  border-top: 1px dashed var(--c10d);
+// 区切りライン（data属性で指定。例：<hr data-line="a">）
+[data-line="a"] {
+  border: 0;
+  height: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid var(--c10);
+  margin: 0.8em 2em;
+}
 
-  // 点線
-  &--dotted {
-    border-top-style: dotted;
-  }
+[data-line="dots"],
+[data-line="dots_b"] {
+  border: 0;
+  height: 15px;
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-  // 実線（細い）
-  &--solid {
-    border-top-style: solid;
-  }
-
-  // 二重線
-  &--double {
-    border-top: 3px double var(--c10d);
-  }
-
-  // 両端が消えるグラデーション線
-  &--fade {
-    height: 1px;
-    border-top: none;
-    background: linear-gradient(to right, transparent, var(--c10c), transparent);
-  }
-
-  // 中央に点を置く装飾線
-  &--dot {
-    position: relative;
-    overflow: visible;
-
-    &::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--c10c);
-      transform: translate(-50%, -50%);
-    }
-  }
-
-  // 短い太線（アクセント）
-  &--accent {
-    width: 56px;
-    border-top: 3px solid var(--c4);
-    border-radius: 999px;
+  &::before {
+    content: "●●●";
+    font-size: 0.4rem;
+    letter-spacing: 0.8rem;
+    opacity: 0.5;
   }
 }
