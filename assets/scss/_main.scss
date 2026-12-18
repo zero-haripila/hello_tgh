@@ -507,7 +507,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .information { background: $white; }
 
 // 練習メニュー詳細（インフォメーションと同じ白背景）
-.practice-menu { background: $white; }
+.practice-menu { background: var(--c2g); }
 
 // --- CTA ---
 .cta {
@@ -583,8 +583,9 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .practice-menu {
   &__summary {
     margin-bottom: 8px;
-    padding: 14px 12px;
-    background: var(--c2g);
+    padding: 28px 16px 20px;
+    background: $white;
+    border: 1px solid var(--c2f);
 
     .practice-card__detail {
       padding: 8px 0 0;
