@@ -583,9 +583,20 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .practice-menu {
   &__header {
     margin-bottom: 20px;
-    padding: 28px 12px 20px;
+    padding: 28px 16px 12px;
     background: var(--c2g);
-    border-radius: 6px;
+    border: 1px solid var(--c2f);
+    border-radius: 10px;
+
+    .practice-card__detail {
+      padding: 8px 4px 0;
+
+      div { border-bottom-color: var(--c2f); }
+      dt {
+        color: var(--c2c);
+        &::after { content: "："; }
+      }
+    }
   }
   &__summary {
     margin-bottom: 8px;

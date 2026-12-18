@@ -678,9 +678,22 @@ h1, h2, h3, p, dl, dd {
 
 .practice-menu__header {
   margin-bottom: 20px;
-  padding: 28px 12px 20px;
+  padding: 28px 16px 12px;
   background: var(--c2g);
-  border-radius: 6px;
+  border: 1px solid var(--c2f);
+  border-radius: 10px;
+}
+.practice-menu__header .practice-card__detail {
+  padding: 8px 4px 0;
+}
+.practice-menu__header .practice-card__detail div {
+  border-bottom-color: var(--c2f);
+}
+.practice-menu__header .practice-card__detail dt {
+  color: var(--c2c);
+}
+.practice-menu__header .practice-card__detail dt::after {
+  content: "：";
 }
 .practice-menu__summary {
   margin-bottom: 8px;
