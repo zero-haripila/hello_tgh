@@ -174,7 +174,7 @@
   &__menu {
     font-size: 1.25rem;
     font-weight: 700;
-    color: $purple-deep;
+    color: var(--c2c);
   }
   &__heading {
     margin: 36px 0 14px;
@@ -187,13 +187,13 @@
     margin: 24px 0 10px;
     font-size: 1rem;
     font-weight: 700;
-    color: $purple-deep;
+    color: var(--c2c);
   }
   &__points {
     margin-bottom: 16px;
 
     div { margin-bottom: 12px; }
-    dt { font-weight: 700; color: $purple-deep; }
+    dt { font-weight: 700; color: var(--c2c); }
     dd { line-height: 1.8; }
   }
   &__caption {

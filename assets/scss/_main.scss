@@ -580,7 +580,9 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   &__summary {
     margin-bottom: 8px;
     padding: 14px 12px;
-    background: var(--c10e);
+    background: var(--c2g);
+
+    .practice-card__detail dt { color: var(--c2c); }
     border-radius: 6px;
   }
   &__table {
@@ -594,7 +596,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
       padding: 8px 4px;
       border-bottom: 1px solid var(--c10c);
     }
-    th { color: $purple-deep; }
+    th { color: var(--c2c); }
 
     &--phase {
       text-align: left;
