@@ -490,7 +490,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
       display: grid;
       grid-template-columns: subgrid;
       grid-column: 1 / -1;
-      column-gap: 14px;
+      column-gap: 8px;
       padding: 7px 0;
       border-bottom: 1px dashed $line;
       &:last-child { border-bottom: none; }
