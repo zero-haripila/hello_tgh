@@ -285,6 +285,15 @@ h1, h2, h3, p, dl, dd { margin: 0; }
       background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
     }
   }
+  &__logo {
+    position: absolute;
+    top: 32px;
+    left: 40px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+  }
   &__dots {
     position: absolute;
     left: 50%;
@@ -402,6 +411,8 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     padding-right: 72px; // 右上固定のナビボタンと重ならないように
 
     @include md { padding-right: 0; }
+    // PC表示時は左カラムにロゴを出すため中央ヒーローのロゴは非表示
+    @include lg { display: none; }
   }
   &__logo {
     display: flex;
