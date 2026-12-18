@@ -65,7 +65,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.35em;
-    color: $purple-deep;
+    color: var(--c4);
     margin-bottom: 14px;
   }
   &__catch {
@@ -76,10 +76,10 @@
     letter-spacing: 0.06em;
   }
   &__sub {
-    margin-top: 16px;
+    margin-top: 10px;
     font-family: $font-round;
     font-weight: 700;
-    font-size: 17px;
+    font-size: 16px;
     letter-spacing: 0.35em;
   }
 }
