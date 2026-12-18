@@ -60,9 +60,29 @@
   li {
     padding-left: 1em;
     text-indent: -1em;
+
     &::before {
       content: "・";
     }
   }
 }
 
+// --- 小さい■マーカーのリスト ---
+.square-list {
+  list-style: none;
+  margin-bottom: 16px;
+
+  li {
+    padding-left: 1.2em;
+    text-indent: -1.2em;
+    line-height: 1.8;
+
+    &::before {
+      content: "■";
+      margin-right: 0.6em;
+      font-size: 0.55em;
+      color: var(--c2c);
+      vertical-align: 0.15em;
+    }
+  }
+}
