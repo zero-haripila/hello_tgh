@@ -356,6 +356,10 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 
 // --- ヒーロー（中央メイン） ---
 .hero {
+  // 下層ページ用：トップページの半分の高さ
+  &--sub &__visual {
+    min-height: 31svh;
+  }
   &__visual {
     position: relative;
     display: flex;
@@ -419,10 +423,12 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     display: flex;
     align-items: center;
     min-height: 48px; // ナビボタンと同じ高さでロゴを中央に
+
   }
   &__copy { position: relative; z-index: 1; }
   &__lead {
     padding: 12px 22px 8px;
+
     p { margin-bottom: 22px; }
   }
   &__actions {
