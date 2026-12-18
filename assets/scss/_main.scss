@@ -652,6 +652,18 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     height: 80%;
     background: var(--c4c);
   }
+  &__callout {
+    margin-bottom: 16px;
+    padding: 20px 18px 6px;
+    background: var(--c2g);
+    border-left: 4px solid var(--c2);
+    border-radius: 6px;
+
+    &--lt {
+      background: var(--c4d);
+      border-left-color: var(--c4c);
+    }
+  }
   &__table {
     width: 100%;
     margin-bottom: 8px;

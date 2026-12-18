@@ -753,6 +753,17 @@ h1, h2, h3, p, dl, dd {
   height: 80%;
   background: var(--c4c);
 }
+.practice-menu__callout {
+  margin-bottom: 16px;
+  padding: 20px 18px 6px;
+  background: var(--c2g);
+  border-left: 4px solid var(--c2);
+  border-radius: 6px;
+}
+.practice-menu__callout--lt {
+  background: var(--c4d);
+  border-left-color: var(--c4c);
+}
 .practice-menu__table {
   width: 100%;
   margin-bottom: 8px;
@@ -1015,6 +1026,18 @@ h1, h2, h3, p, dl, dd {
   margin-bottom: 0;
   text-align: center;
   font-size: 0.85rem;
+}
+.practice-menu__callout-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--c2c);
+}
+.practice-menu__callout--lt .practice-menu__callout-title {
+  color: var(--c4b);
+}
+.practice-menu__callout-strong {
+  font-weight: 700;
+  color: var(--c4b);
 }
 .practice-menu__caption {
   font-size: 0.8rem;

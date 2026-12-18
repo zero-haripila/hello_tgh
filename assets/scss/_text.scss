@@ -257,6 +257,16 @@
     text-align: center;
     font-size: 0.85rem;
   }
+  &__callout-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--c2c);
+  }
+  &__callout--lt &__callout-title { color: var(--c4b); }
+  &__callout-strong {
+    font-weight: 700;
+    color: var(--c4b);
+  }
   &__caption {
     font-size: 0.8rem;
     color: var(--c0b);
