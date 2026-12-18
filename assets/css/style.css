@@ -257,7 +257,7 @@ h1, h2, h3, p, dl, dd {
   max-height: 100dvh;
   padding: calc(10px + env(safe-area-inset-top)) 24px 48px;
   background: #fff8ec;
-  border-radius: 0 0 50% 50% / 0 0 40px 40px;
+  border-radius: 0 0 50% 50%/0 0 40px 40px;
   box-shadow: 0 12px 32px rgba(20, 16, 31, 0.18);
   overflow-y: auto;
   transform: translateY(-105%);
@@ -371,13 +371,13 @@ h1, h2, h3, p, dl, dd {
   opacity: 1;
 }
 .side-hero__slide--1 {
-  background: url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+  background: url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
 }
 .side-hero__slide--2 {
-  background: url("../images/tgh_hero_a.jpg") 88% center / cover no-repeat;
+  background: url("../images/tgh_hero_a.jpg") 88% center/cover no-repeat;
 }
 .side-hero__slide--3 {
-  background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
+  background: url("../images/tgh_hero_e.jpg") 65% 100%/auto 118% no-repeat;
 }
 .side-hero__logo {
   position: absolute;
@@ -481,11 +481,11 @@ h1, h2, h3, p, dl, dd {
   border-radius: 0;
   color: #1b1530;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
 }
-@media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
+@media (max-width: 767px) and (min-aspect-ratio: 3/2) {
   .hero__visual {
-    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
   }
 }
 .hero__visual::after {
@@ -572,17 +572,17 @@ h1, h2, h3, p, dl, dd {
   border-color: rgba(67, 44, 122, 0.6);
 }
 .practice-card__visual--sat {
-  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55%/cover no-repeat;
 }
 .practice-card__visual--night {
-  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20%/cover no-repeat;
 }
 .practice-card__detail {
   padding: 18px 20px 8px;
 }
 .practice-card__detail div {
   display: flex;
-  gap: 14px;
+  gap: 10px;
   padding: 7px 0;
   border-bottom: 1px dashed #e8dcc8;
 }
@@ -617,7 +617,7 @@ h1, h2, h3, p, dl, dd {
   height: 170px;
   margin-bottom: 26px;
   border-radius: 6px;
-  background: url("../images/rc_kouikikouen_d.jpg") center 42% / cover no-repeat;
+  background: url("../images/rc_kouikikouen_d.jpg") center 42%/cover no-repeat;
 }
 .cta__lead {
   margin-bottom: 26px;
@@ -1123,6 +1123,4 @@ h1, h2, h3, p, dl, dd {
 }
 .venue-list li::before {
   content: "・";
-}
-
-/*# sourceMappingURL=style.css.map */
+}/*# sourceMappingURL=style.css.map */
