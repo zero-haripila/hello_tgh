@@ -589,11 +589,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     .practice-card__detail {
       padding: 8px 0 0;
 
-      dt {
-        // 5文字（リカバリー／総走行距離）でも枠を超えず、ddの左端が縦に揃う幅
-        flex-basis: 5.5em;
-        color: var(--c2c);
-      }
+      dt { color: var(--c2c); }
     }
     border-radius: 6px;
   }
