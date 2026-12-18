@@ -190,10 +190,12 @@
   &__menu {
     margin-bottom: 8px;
     text-align: center;
-    font-size: 1.5rem;
+    font-size: 2.2rem;
     font-weight: 700;
     line-height: 1.3;
     color: var(--c2c);
+
+    &--event { font-size: 1.4rem; }
   }
   &__recovery {
     margin-bottom: 10px;
@@ -206,11 +208,6 @@
     text-align: center;
     font-size: 0.9rem;
     color: var(--c0b);
-  }
-  &__total_2 {
-    text-align: center;
-    font-size: 0.9rem;
-    color: var(--c2c);
   }
   &__heading {
     margin: 36px 0 14px;
