@@ -486,7 +486,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 
     div {
       display: flex;
-      gap: 14px;
+      gap: 10px;
       padding: 7px 0;
       border-bottom: 1px dashed $line;
       &:last-child { border-bottom: none; }
