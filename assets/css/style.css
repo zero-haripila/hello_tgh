@@ -865,10 +865,12 @@ h1, h2, h3, p, dl, dd {
 }
 .practice-menu__heading {
   margin: 36px 0 14px;
+  padding-left: 2.6em;
+  text-indent: -2.6em;
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.5;
-  color: #1b1530;
+  color: var(--c2c);
 }
 .practice-menu__sub {
   margin: 24px 0 10px;
