@@ -97,12 +97,12 @@
   &__title {
     font-family: $font-serif;
     font-weight: 700;
-    font-size: 32px;
+    font-size: 28px;
     line-height: 1.5;
     color: $ink;
     margin-bottom: 26px;
 
-    @include md { font-size: 36px; }
+    @include md { font-size: 32px; }
   }
 }
 

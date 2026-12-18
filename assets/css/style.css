@@ -674,7 +674,7 @@ h1, h2, h3, p, dl, dd {
 
 .practice-menu__summary {
   margin-bottom: 8px;
-  padding: 18px;
+  padding: 14px 12px;
   background: var(--c10e);
   border-radius: 6px;
 }
@@ -778,14 +778,14 @@ h1, h2, h3, p, dl, dd {
 .section__title {
   font-family: "Noto Sans JP", sans-serif;
   font-weight: 700;
-  font-size: 32px;
+  font-size: 28px;
   line-height: 1.5;
   color: #1b1530;
   margin-bottom: 26px;
 }
 @media (min-width: 768px) {
   .section__title {
-    font-size: 36px;
+    font-size: 32px;
   }
 }
 
