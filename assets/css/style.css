@@ -511,7 +511,7 @@ h1, h2, h3, p, dl, dd {
 }
 @media (min-width: 1024px) {
   .hero__top {
-    display: none;
+    visibility: hidden;
   }
 }
 .hero__logo {

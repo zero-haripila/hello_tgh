@@ -412,7 +412,8 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 
     @include md { padding-right: 0; }
     // PC表示時は左カラムにロゴを出すため中央ヒーローのロゴは非表示
-    @include lg { display: none; }
+    // （キャッチコピーの位置を保つため領域は残す）
+    @include lg { visibility: hidden; }
   }
   &__logo {
     display: flex;
