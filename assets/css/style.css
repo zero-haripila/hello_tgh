@@ -1050,6 +1050,10 @@ h1, h2, h3, p, dl, dd {
   border-radius: 6px;
 }
 
+.information__text {
+  margin-bottom: 14px;
+}
+
 .badge {
   display: inline-block;
   padding: 2px 12px;
