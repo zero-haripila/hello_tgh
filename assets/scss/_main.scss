@@ -371,14 +371,14 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     // 左スライド3枚目と同じく少し拡大して下寄せし、人物を上に持ってくる
     background:
       linear-gradient(180deg, rgba($cream, 0) 42%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
-      url("../images/rc_ooshiba_suimon_b.jpg") center center / cover no-repeat;
+      url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
 
     // スマホ横向きなど横に長い表示では拡大分でも横幅が足りなくなるためcoverに戻す
     // （その場合は縦に余りが出るので下寄せで人物は上に来る）
     @media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
       background:
         linear-gradient(180deg, rgba($cream, 0) 42%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
-        url("../images/rc_ooshiba_suimon_b.jpg") center center / cover no-repeat;
+        url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
     }
 
     &::after {
