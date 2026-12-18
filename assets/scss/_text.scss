@@ -125,13 +125,11 @@
   }
   &__detail {
     dt {
-      flex: 0 0 4.5em;
       white-space: nowrap;
       font-weight: 700;
       color: $purple-deep;
     }
     dd {
-      flex: 1;
       min-width: 0;
       font-size: 0.9rem;
       line-height: 1.6;
