@@ -65,7 +65,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.35em;
-    color: var(--c4);
+    color: $purple-deep;
     margin-bottom: 14px;
   }
   &__catch {
@@ -76,10 +76,10 @@
     letter-spacing: 0.06em;
   }
   &__sub {
-    margin-top: 10px;
+    margin-top: 16px;
     font-family: $font-round;
     font-weight: 700;
-    font-size: 16px;
+    font-size: 17px;
     letter-spacing: 0.35em;
   }
 }
@@ -162,5 +162,47 @@
     text-align: center;
     font-size: 12px;
     color: #888;
+  }
+}
+
+// 練習メニュー詳細の文字
+.practice-menu {
+  p { margin-bottom: 16px; line-height: 1.8; }
+
+  &__lead { font-size: 1.05rem; }
+  &__menu {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $purple-deep;
+  }
+  &__heading {
+    margin: 36px 0 14px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.5;
+    color: $ink;
+  }
+  &__sub {
+    margin: 24px 0 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: $purple-deep;
+  }
+  &__points {
+    margin-bottom: 16px;
+
+    div { margin-bottom: 12px; }
+    dt { font-weight: 700; color: $purple-deep; }
+    dd { line-height: 1.8; }
+  }
+  &__caption {
+    font-size: 0.8rem;
+    color: var(--c0b);
+    text-align: center;
+  }
+  &__note {
+    padding: 16px;
+    background: var(--c4d);
+    border-radius: 6px;
   }
 }

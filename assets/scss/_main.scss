@@ -574,3 +574,32 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     opacity: 0.5;
   }
 }
+
+// 練習メニュー詳細の表・要約ボックス
+.practice-menu {
+  &__summary {
+    margin-bottom: 8px;
+    padding: 18px;
+    background: var(--c10e);
+    border-radius: 6px;
+  }
+  &__table {
+    width: 100%;
+    margin-bottom: 8px;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    text-align: center;
+
+    th, td {
+      padding: 8px 4px;
+      border-bottom: 1px solid var(--c10c);
+    }
+    th { color: $purple-deep; }
+
+    &--phase {
+      text-align: left;
+
+      th:first-child, td:first-child { white-space: nowrap; }
+    }
+  }
+}

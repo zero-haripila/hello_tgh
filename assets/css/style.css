@@ -672,6 +672,33 @@ h1, h2, h3, p, dl, dd {
   opacity: 0.5;
 }
 
+.practice-menu__summary {
+  margin-bottom: 8px;
+  padding: 18px;
+  background: var(--c10e);
+  border-radius: 6px;
+}
+.practice-menu__table {
+  width: 100%;
+  margin-bottom: 8px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.practice-menu__table th, .practice-menu__table td {
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--c10c);
+}
+.practice-menu__table th {
+  color: #432c7a;
+}
+.practice-menu__table--phase {
+  text-align: left;
+}
+.practice-menu__table--phase th:first-child, .practice-menu__table--phase td:first-child {
+  white-space: nowrap;
+}
+
 .text-link {
   color: #432c7a;
   font-weight: 700;
@@ -809,6 +836,55 @@ h1, h2, h3, p, dl, dd {
   text-align: center;
   font-size: 12px;
   color: #888;
+}
+
+.practice-menu p {
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+.practice-menu__lead {
+  font-size: 1.05rem;
+}
+.practice-menu__menu {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #432c7a;
+}
+.practice-menu__heading {
+  margin: 36px 0 14px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #1b1530;
+}
+.practice-menu__sub {
+  margin: 24px 0 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #432c7a;
+}
+.practice-menu__points {
+  margin-bottom: 16px;
+}
+.practice-menu__points div {
+  margin-bottom: 12px;
+}
+.practice-menu__points dt {
+  font-weight: 700;
+  color: #432c7a;
+}
+.practice-menu__points dd {
+  line-height: 1.8;
+}
+.practice-menu__caption {
+  font-size: 0.8rem;
+  color: var(--c0b);
+  text-align: center;
+}
+.practice-menu__note {
+  padding: 16px;
+  background: var(--c4d);
+  border-radius: 6px;
 }
 
 .badge {
