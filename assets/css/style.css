@@ -803,7 +803,8 @@ h1, h2, h3, p, dl, dd {
   letter-spacing: 0.02em;
 }
 .practice-card__detail dt {
-  flex: 0 0 3.5em;
+  flex: 0 0 4.5em;
+  white-space: nowrap;
   font-weight: 700;
   color: #432c7a;
 }
