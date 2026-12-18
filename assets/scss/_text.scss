@@ -237,6 +237,26 @@
     dt { font-weight: 700; color: var(--c2c); }
     dd { line-height: 1.8; }
   }
+  &__chart-title {
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--c2c);
+  }
+  &__bar-label {
+    margin: 8px 0 2px;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--c2c);
+  }
+  &__bar--lt &__bar-label { color: var(--c4b); }
+  &__bar-dist {
+    margin-bottom: 0;
+    text-align: center;
+    font-size: 0.85rem;
+  }
   &__caption {
     font-size: 0.8rem;
     color: var(--c0b);
