@@ -482,11 +482,15 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     }
   }
   &__detail {
+    display: grid;
+    grid-template-columns: auto 1fr;
     padding: 18px 20px 8px;
 
     div {
-      display: flex;
-      gap: 10px;
+      display: grid;
+      grid-template-columns: subgrid;
+      grid-column: 1 / -1;
+      column-gap: 14px;
       padding: 7px 0;
       border-bottom: 1px dashed $line;
       &:last-child { border-bottom: none; }
@@ -582,7 +586,15 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     padding: 14px 12px;
     background: var(--c2g);
 
-    .practice-card__detail dt { color: var(--c2c); }
+    .practice-card__detail {
+      padding: 8px 0 0;
+
+      dt {
+        // 5文字（リカバリー／総走行距離）でも枠を超えず、ddの左端が縦に揃う幅
+        flex-basis: 5.5em;
+        color: var(--c2c);
+      }
+    }
     border-radius: 6px;
   }
   &__table {
