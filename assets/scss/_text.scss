@@ -88,7 +88,7 @@
 .section {
   &__en {
     font-family: $font-en;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.35em;
     color: $coral-deep;
@@ -100,7 +100,7 @@
     font-size: 28px;
     line-height: 1.5;
     color: $ink;
-    margin-bottom: 26px;
+    margin-bottom: 20px;
 
     @include md { font-size: 32px; }
   }

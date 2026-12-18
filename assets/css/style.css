@@ -769,7 +769,7 @@ h1, h2, h3, p, dl, dd {
 
 .section__en {
   font-family: "Noto Sans JP", sans-serif;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.35em;
   color: #e64a1f;
@@ -781,7 +781,7 @@ h1, h2, h3, p, dl, dd {
   font-size: 28px;
   line-height: 1.5;
   color: #1b1530;
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 @media (min-width: 768px) {
   .section__title {
