@@ -585,7 +585,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     margin-bottom: 20px;
     padding: 28px 16px 12px;
     background: var(--c2g);
-    border: 1px solid var(--c2f);
+    border: 2px solid var(--c2f);
     border-radius: 10px;
 
     .practice-card__detail {
@@ -594,7 +594,12 @@ h1, h2, h3, p, dl, dd { margin: 0; }
       div { border-bottom-color: var(--c2f); }
       dt {
         color: var(--c2c);
-        &::after { content: "："; }
+        &::after { content: "："; 
+        }
+      }
+      dd{
+        padding: 0;
+        margin: 0;
       }
     }
   }
