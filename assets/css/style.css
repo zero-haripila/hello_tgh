@@ -604,7 +604,7 @@ h1, h2, h3, p, dl, dd {
 }
 
 .practice-menu {
-  background: var(--c2g);
+  background: #ffffff;
 }
 
 .cta {
@@ -676,6 +676,12 @@ h1, h2, h3, p, dl, dd {
   opacity: 0.5;
 }
 
+.practice-menu__header {
+  margin-bottom: 20px;
+  padding: 28px 12px 20px;
+  background: var(--c2g);
+  border-radius: 6px;
+}
 .practice-menu__summary {
   margin-bottom: 8px;
   padding: 28px 16px 20px;
