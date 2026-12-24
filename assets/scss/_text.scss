@@ -4,12 +4,6 @@
 
 @use "custom" as *;
 
-.text-link {
-  color: $purple-deep;
-  font-weight: 700;
-  text-decoration: none;
-}
-
 // 左カラム下部テロップ
 .side-hero {
   &__en {
