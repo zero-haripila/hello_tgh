@@ -539,7 +539,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   text-align: left;
   font-size: 14px;
 
-  a { color: $white; }
+  a { color: $white; text-decoration: none; }
 
   // 住所などのブロックは中央に置き、中のテキストは左揃え
   &__info {
