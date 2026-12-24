@@ -75,6 +75,14 @@
     });
   });
 
+  // --- ページ先頭へスクロール ---
+  document.querySelectorAll(".js-to-top").forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
   // --- 左カラム：ヒーロー画像4枚の自動切り替え ---
   var slides = document.querySelectorAll(".side-hero__slide");
   var dots = document.querySelectorAll(".side-hero__dots span");
