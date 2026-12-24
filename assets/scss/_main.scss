@@ -534,10 +534,12 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 // --- フッター ---
 .site-footer {
   padding: 44px 20px calc(28px + env(safe-area-inset-bottom)); // コピーライト下端を左右カラム最下段と揃える
-  background: #fff;
-  color: $text;
+  background: #3F3832;
+  color: $white;
   text-align: left;
   font-size: 14px;
+
+  a { color: $white; }
 
   // 住所などのブロックは中央に置き、中のテキストは左揃え
   &__info {

@@ -633,10 +633,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
 
 .site-footer {
   padding: 44px 20px calc(28px + env(safe-area-inset-bottom));
-  background: #fff;
-  color: #333333;
+  background: #3F3832;
+  color: #ffffff;
   text-align: left;
   font-size: 14px;
+}
+.site-footer a {
+  color: #ffffff;
 }
 .site-footer__info {
   width: fit-content;
@@ -911,7 +914,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #1b1530;
+  color: #ffffff;
 }
 .site-footer__office {
   font-weight: 700;
