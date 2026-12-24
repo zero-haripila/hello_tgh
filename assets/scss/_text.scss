@@ -122,14 +122,13 @@
     letter-spacing: 0.02em;
   }
   &__detail {
-    dt {
+    th {
       white-space: nowrap;
       font-weight: 700;
       font-size: 0.8rem;
       color: $purple-deep;
     }
-    dd {
-      min-width: 0;
+    td {
       font-size: 0.9rem;
       line-height: 1.6;
     }

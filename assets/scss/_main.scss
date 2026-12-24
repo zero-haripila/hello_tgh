@@ -482,23 +482,19 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     }
   }
   &__detail {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    padding: 18px 20px 8px;
+    width: calc(100% - 40px);
+    margin: 18px 20px 8px;
+    border-collapse: collapse;
 
-    div {
-      display: grid;
-      // サブグリッド未対応（古いiPhone等）向けフォールバック
-      grid-template-columns: 5.5em 1fr;
-      grid-column: 1 / -1;
-      column-gap: 4px;
-
-      @supports (grid-template-columns: subgrid) {
-        grid-template-columns: subgrid;
-      }
+    th, td {
       padding: 7px 0;
+      text-align: left;
+      vertical-align: top;
       border-bottom: 1px dashed $line;
-      &:last-child { border-bottom: none; }
+    }
+    th { padding-right: 4px; }
+    tr:last-child {
+      th, td { border-bottom: none; }
     }
   }
   &__link {
@@ -596,10 +592,11 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     border-radius: 10px;
 
     .practice-card__detail {
-      padding: 8px 4px 0;
+      width: calc(100% - 8px);
+      margin: 8px 4px 0;
 
-      div { border-bottom-color: var(--c2f); }
-      dt {
+      th, td { border-bottom-color: var(--c2f); }
+      th {
         color: var(--c2c);
         &::after { content: "："; }
       }
@@ -615,7 +612,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
       padding: 8px 0 0;
 
       div { border-bottom-color: var(--c2f); }
-      dt {
+      th {
         color: var(--c2c);
         &::after { content: "："; }
       }

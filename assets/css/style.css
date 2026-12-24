@@ -578,26 +578,20 @@ h1, h2, h3, h4, h5, p, dl, dd {
   background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
 }
 .practice-card__detail {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  padding: 18px 20px 8px;
+  width: calc(100% - 40px);
+  margin: 18px 20px 8px;
+  border-collapse: collapse;
 }
-.practice-card__detail div {
-  display: grid;
-  grid-template-columns: 5.5em 1fr;
-  grid-column: 1 / -1;
-  column-gap: 4px;
-}
-@supports (grid-template-columns: subgrid) {
-  .practice-card__detail div {
-    grid-template-columns: subgrid;
-  }
-}
-.practice-card__detail div {
+.practice-card__detail th, .practice-card__detail td {
   padding: 7px 0;
+  text-align: left;
+  vertical-align: top;
   border-bottom: 1px dashed #e8dcc8;
 }
-.practice-card__detail div:last-child {
+.practice-card__detail th {
+  padding-right: 4px;
+}
+.practice-card__detail tr:last-child th, .practice-card__detail tr:last-child td {
   border-bottom: none;
 }
 .practice-card__link {
@@ -695,15 +689,16 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-radius: 10px;
 }
 .practice-menu__header .practice-card__detail {
-  padding: 8px 4px 0;
+  width: calc(100% - 8px);
+  margin: 8px 4px 0;
 }
-.practice-menu__header .practice-card__detail div {
+.practice-menu__header .practice-card__detail th, .practice-menu__header .practice-card__detail td {
   border-bottom-color: var(--c2f);
 }
-.practice-menu__header .practice-card__detail dt {
+.practice-menu__header .practice-card__detail th {
   color: var(--c2c);
 }
-.practice-menu__header .practice-card__detail dt::after {
+.practice-menu__header .practice-card__detail th::after {
   content: "：";
 }
 .practice-menu__summary {
@@ -718,10 +713,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__summary .practice-card__detail div {
   border-bottom-color: var(--c2f);
 }
-.practice-menu__summary .practice-card__detail dt {
+.practice-menu__summary .practice-card__detail th {
   color: var(--c2c);
 }
-.practice-menu__summary .practice-card__detail dt::after {
+.practice-menu__summary .practice-card__detail th::after {
   content: "：";
 }
 .practice-menu__summary {
@@ -896,14 +891,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-weight: 700;
   letter-spacing: 0.02em;
 }
-.practice-card__detail dt {
+.practice-card__detail th {
   white-space: nowrap;
   font-weight: 700;
   font-size: 0.8rem;
   color: #432c7a;
 }
-.practice-card__detail dd {
-  min-width: 0;
+.practice-card__detail td {
   font-size: 0.9rem;
   line-height: 1.6;
 }
