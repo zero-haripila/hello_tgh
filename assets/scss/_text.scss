@@ -115,7 +115,7 @@
 // 定期練習会カードの文字
 .practice-card {
   &__head {
-    h3 {
+    h3, h4 {
       font-family: $font-serif;
       font-size: 24px;
       color: $ink;

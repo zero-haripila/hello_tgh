@@ -29,7 +29,7 @@ body {
 img { max-width: 100%; height: auto; vertical-align: middle; }
 a { color: inherit; }
 ul { margin: 0; padding: 0; list-style: none; }
-h1, h2, h3, p, dl, dd { margin: 0; }
+h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 
 :focus-visible {
   outline: 3px solid $volt-deep;

@@ -108,7 +108,7 @@ ul {
   list-style: none;
 }
 
-h1, h2, h3, p, dl, dd {
+h1, h2, h3, h4, h5, p, dl, dd {
   margin: 0;
 }
 
@@ -880,7 +880,7 @@ h1, h2, h3, p, dl, dd {
   }
 }
 
-.practice-card__head h3 {
+.practice-card__head h3, .practice-card__head h4 {
   font-family: "Noto Sans JP", sans-serif;
   font-size: 24px;
   color: #1b1530;
