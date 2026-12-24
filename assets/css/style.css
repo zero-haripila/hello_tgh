@@ -1276,7 +1276,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .info-list a:hover {
   color: #e64a1f;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .venue-list {
