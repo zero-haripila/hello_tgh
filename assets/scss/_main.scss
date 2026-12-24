@@ -609,9 +609,10 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     border: 1px solid var(--c2f);
 
     .practice-card__detail {
-      padding: 8px 0 0;
+      width: 100%;
+      margin: 8px 0 0;
 
-      div { border-bottom-color: var(--c2f); }
+      th, td { border-bottom-color: var(--c2f); }
       th {
         color: var(--c2c);
         &::after { content: "："; }

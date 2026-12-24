@@ -708,9 +708,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border: 1px solid var(--c2f);
 }
 .practice-menu__summary .practice-card__detail {
-  padding: 8px 0 0;
+  width: 100%;
+  margin: 8px 0 0;
 }
-.practice-menu__summary .practice-card__detail div {
+.practice-menu__summary .practice-card__detail th, .practice-menu__summary .practice-card__detail td {
   border-bottom-color: var(--c2f);
 }
 .practice-menu__summary .practice-card__detail th {
