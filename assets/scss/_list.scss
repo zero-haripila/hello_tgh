@@ -4,7 +4,7 @@
 
 @use "custom" as *;
 
-// --- ナビリスト共通 ---
+// NOTE: ナビリスト共通
 .nav-list {
   a {
     display: block;
@@ -28,7 +28,7 @@
   }
 }
 
-// --- インフォメーション ---
+// NOTE: インフォメーション
 .info-list {
   li {
     display: flex;
@@ -53,7 +53,7 @@
   }
 }
 
-// --- 練習会の開催場所リスト ---
+// NOTE: 練習会の開催場所リスト
 .venue-list {
   list-style: none;
 
@@ -67,7 +67,7 @@
   }
 }
 
-// --- 図形マーカーのリスト ---
+// NOTE: 図形マーカーのリスト
 // サイズと図形はclass、カラーと表示位置はdataで指定
 // 例: <ul class="me-list me-list--square" data-color="2c">
 //     <ul class="la-list la-list--circle" data-color="4" data-ml="1" data-fw="700">
@@ -152,7 +152,7 @@
 [data-color="10f"] { --list-color: var(--c10f); }
 [data-color="10g"] { --list-color: var(--c10g); }
 
-// --- 簡易調整（任意の要素に付与） ---
+// NOTE: 簡易調整（任意の要素に付与）
 // margin-left: data-ml="1"
 [data-ml="05"] { margin-left: 0.5em; }
 [data-ml="1"] { margin-left: 1em; }

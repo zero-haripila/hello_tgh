@@ -4,7 +4,7 @@
 
 @use "custom" as *;
 
-// --- ベース ---
+// NOTE: ベース
 *,
 *::before,
 *::after { box-sizing: border-box; }
@@ -39,7 +39,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 .section { scroll-margin-top: 20px; }
 @include md { .section { scroll-margin-top: 24px; } }
 
-// --- ボタン ---
+// NOTE: ボタン
 .btn {
   display: flex;
   align-items: center;
@@ -77,7 +77,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- SNS公式アイコン（形は改変しない） ---
+// NOTE: SNS公式アイコン（形は改変しない）
 .sns-icon {
   display: block;
   width: 40px;
@@ -88,7 +88,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   &:hover { transform: translateY(-3px); }
 }
 
-// --- スマホ用ナビボタン（丸形・半透明・右上固定） ---
+// NOTE: スマホ用ナビボタン（丸形・半透明・右上固定）
 .nav-toggle {
   position: fixed;
   top: calc(10px + env(safe-area-inset-top)); // ナビ内ロゴと中心の高さを合わせる
@@ -131,7 +131,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   @include md { display: none; }
 }
 
-// --- スマホ用ナビ（上から降りてくる） ---
+// NOTE: スマホ用ナビ（上から降りてくる）
 // ウインドウから下位は明度を若干トーンダウンする（ぼかしはしない）
 .nav-overlay {
   position: fixed;
@@ -208,7 +208,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   @include md { display: none; }
 }
 
-// --- レイアウト ---
+// NOTE: レイアウト
 // 参考サイト（GLOBAL WORK ライトウォーム特設LP）準拠：
 // 左右カラムにメインカラムを挟む3カラム。上下・外周に余白は設けず全高、
 // 左カラム右側と右カラム左側にのみ20pxの余白（基本ベース色 #EBEBEB が見える溝）を取る
@@ -236,7 +236,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   // （.mainにも同じ背景を付けると開始位置のずれで継ぎ目が出る）
 }
 
-// --- 左カラム：ヒーロー（1024px以上） ---
+// NOTE: 左カラム：ヒーロー（1024px以上）
 .side-hero {
   display: none;
 
@@ -317,7 +317,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- 右カラム：ロゴ＋ナビ（768px以上） ---
+// NOTE: 右カラム：ロゴ＋ナビ（768px以上）
 .side-nav {
   display: none;
 
@@ -354,7 +354,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- ヒーロー（中央メイン） ---
+// NOTE: ヒーロー（中央メイン）
 .hero {
   // 下層ページ用：トップページの半分の高さ
   &--sub &__visual {
@@ -427,7 +427,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- セクション共通 ---
+// NOTE: セクション共通
 .section {
   padding: 40px 20px;
 
@@ -438,7 +438,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- 定期練習会 ---
+// NOTE: 定期練習会
 .practice-card {
   border-radius: 10px;
   overflow: hidden;
@@ -494,13 +494,13 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- インフォメーション ---
+// NOTE: インフォメーション
 .information { background: $white; }
 
 // 練習メニュー詳細（インフォメーションと同じ白背景）
 .practice-menu { background: $white; }
 
-// --- CTA ---
+// NOTE: CTA
 .cta {
   color: $text;
   background: #fff;
@@ -522,7 +522,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- フッター ---
+// NOTE: フッター
 .site-footer {
   padding: 44px 20px calc(28px + env(safe-area-inset-bottom)); // コピーライト下端を左右カラム最下段と揃える
   background: #3F3832;
@@ -541,7 +541,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
 }
 
-// --- 動きを抑える設定への配慮 ---
+// NOTE: 動きを抑える設定への配慮
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
