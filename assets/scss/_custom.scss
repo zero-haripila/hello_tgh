@@ -2,7 +2,7 @@
 // カスタムプロパティ（カラー・フォント・ブレイクポイント・ミックスイン）
 // ============================================
 
-// NOTE: カラー（明るい配色：生成り地＋ヴォルトの面＋コーラル少量、紫は締め色）
+// memo: カラー（明るい配色：生成り地＋ヴォルトの面＋コーラル少量、紫は締め色）
 $ink: #1b1530;            // 見出し・濃色テキスト
 $text: #333333;           // 本文
 $purple-deep: #432c7a;    // メインカラー（ヘッダー・濃色セクション）
@@ -21,13 +21,13 @@ $black: #14101f;          // フッター
 $line-green: #06c755;
 $facebook-blue: #1877f2;
 
-// NOTE: フォント
+// memo: フォント
 $font-body: "Noto Sans JP", sans-serif;          // 全体で使用
 $font-serif: $font-body;                         // 見出し（太さで差をつける）
 $font-en: $font-body;                            // 英字ラベル
 $font-round: $font-body;                         // バッジなど
 
-// NOTE: ブレイクポイント
+// memo: ブレイクポイント
 $bp-md: 768px;   // タブレット：中央メイン＋右ナビの2カラム
 $bp-lg: 1024px;  // 3カラム開始（左ヒーローが加わる）
 $bp-xl: 1280px;  // PC：左右カラムが広がる
@@ -36,7 +36,7 @@ $bp-xl: 1280px;  // PC：左右カラムが広がる
 @mixin lg { @media (min-width: $bp-lg) { @content; } }
 @mixin xl { @media (min-width: $bp-xl) { @content; } }
 
-// NOTE: CSSカスタムプロパティ（カラー変数・マーカー）
+// memo: CSSカスタムプロパティ（カラー変数・マーカー）
 :root {
 
   --red-50: #fffafa;
