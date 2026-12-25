@@ -75,7 +75,7 @@
 // 図形: --circle / --square / --triangle（右向き） / --diamond
 // カラー: data-color に --c系コード（c1a, c2c, c4a, c10a など）
 .la-list, .me-list, .sm-list {
-  --list-color: var(--c0);
+  --list-color: var(--c0a);
   --list-shape: 0.5em;
   list-style: none;
   margin-bottom: 16px;
@@ -130,7 +130,7 @@
 [data-color="c4c"] { --list-color: var(--c4c); }
 [data-color="c4d"] { --list-color: var(--c4d); }
 [data-color="c5a"] { --list-color: var(--c5a); }
-[data-color="c5b"] { --list-color: var(--c5b); }
+[data-color="c5b"] { --list-color: var(--c6c); }
 [data-color="c5c"] { --list-color: var(--c5c); }
 [data-color="c6a"] { --list-color: var(--c6a); }
 [data-color="c6b"] { --list-color: var(--c6b); }
