@@ -1028,7 +1028,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__en {
   text-align: center;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__title {
   text-align: center;
@@ -1378,7 +1378,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 
 .la-list, .me-list, .sm-list {
-  --list-color: var(--c2c);
+  --list-color: var(--c0);
   --list-shape: 0.5em;
   list-style: none;
   margin-bottom: 16px;
