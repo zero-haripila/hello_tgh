@@ -11,28 +11,28 @@
   --red-800: #a70d0d;
   --red-900: #810a0a;
   --red-950: #5b0707;
-  --green-50: #00f900;
-  --green-100: #00dc00;
-  --green-200: #00be00;
-  --green-300: #00a000;
-  --green-400: #008200;
-  --green-500: #006400;
-  --green-600: #004600;
-  --green-700: #002800;
-  --green-800: #000a00;
-  --green-900: #000500;
-  --green-950: #000500;
-  --goblin-50: #a3d7b5;
-  --goblin-100: #88cc9f;
-  --goblin-200: #6dc089;
-  --goblin-300: #52b574;
-  --goblin-400: #449d62;
-  --goblin-500: #388251;
-  --goblin-600: #2c6740;
-  --goblin-700: #214c2f;
-  --goblin-800: #15311f;
-  --goblin-900: #0a160e;
-  --goblin-950: #020402;
+  --green-50: #56de8b;
+  --green-100: #3ad877;
+  --green-200: #28c966;
+  --green-300: #22ac58;
+  --green-400: #1d9049;
+  --green-500: #17743b;
+  --green-600: #11582d;
+  --green-700: #0c3c1e;
+  --green-800: #061f10;
+  --green-900: #010402;
+  --green-950: #010402;
+  --emerald-50: #fbfefc;
+  --emerald-100: #e7f8ea;
+  --emerald-200: #caefd1;
+  --emerald-300: #ace6b7;
+  --emerald-400: #8fde9e;
+  --emerald-500: #71d584;
+  --emerald-600: #53cc6a;
+  --emerald-700: #39c053;
+  --emerald-800: #30a346;
+  --emerald-900: #278539;
+  --emerald-950: #1f682d;
   --blue-50: #fafbff;
   --blue-100: #d4dfff;
   --blue-200: #acc1ff;
@@ -55,6 +55,17 @@
   --coral-800: #df3c00;
   --coral-900: #b93200;
   --coral-950: #942800;
+  --old-lace-50: #fffdfa;
+  --old-lace-100: #fffdfa;
+  --old-lace-200: #fffdfa;
+  --old-lace-300: #fffdfa;
+  --old-lace-400: #fffdfa;
+  --old-lace-500: #fff7e8;
+  --old-lace-600: #ffefd2;
+  --old-lace-700: #ffe8bc;
+  --old-lace-800: #ffe0a5;
+  --old-lace-900: #ffd88f;
+  --old-lace-950: #ffd079;
   --yellow-50: #ffffcc;
   --yellow-100: #ffffa3;
   --yellow-200: #ffff7a;
@@ -129,17 +140,18 @@
   --c1b: #f36464;
   --c1c: #f9afaf;
   --c1d: #fffafa;
-  --c2a: #006400;
+  --c2a: #17743b;
   --c2b: #00a000;
   --c2c: #00dc00;
-  --c2d: #88cc9f;
+  --c2d: #e7f8ea;
+  --c2e: #caefd1;
   --c3a: #002eb9;
   --c3b: #3366ff;
   --c3c: #84a2ff;
   --c4a: #ff7f50;
   --c4b: #ff4805;
-  --c4c: #b93200;
-  --c4d: #ffd1c0;
+  --c4c: #df3c00;
+  --c4d: #fff7e8;
   --c5a: #ffff00;
   --c5b: #858500;
   --c5c: #ffffa3;
@@ -786,8 +798,8 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__header {
   margin-bottom: 20px;
   padding: 28px 16px 12px;
-  background: var(--c2g);
-  border: 1px solid var(--c2f);
+  background: var(--c2d);
+  border: 1px solid var(--c2e);
   border-radius: 10px;
 }
 .practice-menu__header .practice-card__detail {
@@ -795,7 +807,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   margin: 8px 4px 0;
 }
 .practice-menu__header .practice-card__detail th, .practice-menu__header .practice-card__detail td {
-  border-bottom-color: var(--c2f);
+  border-bottom-color: var(--c2d);
 }
 .practice-menu__header .practice-card__detail th {
   color: var(--c6a);
@@ -828,7 +840,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__chart {
   margin-bottom: 16px;
   padding: 24px 14px 14px;
-  background: var(--c2g);
+  background: var(--c2d);
   border: 1px solid var(--c2f);
   border-radius: 10px;
 }
@@ -852,7 +864,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   justify-content: center;
   width: 100%;
   height: 55%;
-  background: var(--c2);
+  background: var(--c2a);
   border-radius: 6px 6px 0 0;
   color: #ffffff;
   font-size: 0.85rem;
@@ -865,13 +877,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__callout {
   margin-bottom: 16px;
   padding: 20px 18px 6px;
-  background: var(--c2g);
-  border-left: 4px solid var(--c2);
+  background: var(--c2d);
+  border-left: 4px solid var(--c2a);
   border-radius: 6px;
 }
 .practice-menu__callout--lt {
   background: var(--c4d);
-  border-left-color: var(--c4c);
+  border-left-color: var(--c4a);
 }
 .practice-menu__table {
   width: 100%;
@@ -1040,11 +1052,11 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__en {
   text-align: center;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__title {
   text-align: center;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__kind {
   margin-bottom: 10px;
@@ -1052,7 +1064,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.3em;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__menu {
   margin-bottom: 8px;
@@ -1060,7 +1072,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.3;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__menu--event {
   font-size: 1.4rem;
@@ -1070,7 +1082,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__total {
   text-align: center;
@@ -1080,7 +1092,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__total_2 {
   text-align: center;
   font-size: 0.9rem;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__heading {
   margin: 36px 0 14px;
@@ -1089,13 +1101,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.5;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__sub {
   margin: 24px 0 10px;
   font-size: 1rem;
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__points {
   margin-bottom: 16px;
@@ -1105,7 +1117,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__points dt {
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__points dd {
   line-height: 1.8;
@@ -1115,14 +1127,14 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__bar-label {
   margin: 8px 0 2px;
   text-align: center;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__bar--lt .practice-menu__bar-label {
   color: var(--c4b);
@@ -1135,7 +1147,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__callout-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__callout--lt .practice-menu__callout-title {
   color: var(--c4b);
