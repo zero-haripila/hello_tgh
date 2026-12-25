@@ -1954,4 +1954,36 @@ h1, h2, h3, h4, h5, p, dl, dd {
   --list-color: var(--c10g);
 }
 
+[data-ml="05"] {
+  margin-left: 0.5em;
+}
+
+[data-ml="1"] {
+  margin-left: 1em;
+}
+
+[data-ml="15"] {
+  margin-left: 1.5em;
+}
+
+[data-ml="2"] {
+  margin-left: 2em;
+}
+
+[data-fw="400"] {
+  font-weight: 400;
+}
+
+[data-fw="500"] {
+  font-weight: 500;
+}
+
+[data-fw="700"] {
+  font-weight: 700;
+}
+
+[data-fw="900"] {
+  font-weight: 900;
+}
+
 /*# sourceMappingURL=style.css.map */

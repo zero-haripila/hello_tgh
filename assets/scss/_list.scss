@@ -263,3 +263,16 @@
 [data-list="diamond10e"] { --list-color: var(--c10e); }
 [data-list="diamond10f"] { --list-color: var(--c10f); }
 [data-list="diamond10g"] { --list-color: var(--c10g); }
+
+// --- 簡易調整（任意の要素に付与） ---
+// margin-left: <ul data-list="square2c" data-ml="1">
+[data-ml="05"] { margin-left: 0.5em; }
+[data-ml="1"] { margin-left: 1em; }
+[data-ml="15"] { margin-left: 1.5em; }
+[data-ml="2"] { margin-left: 2em; }
+
+// font-weight: <ul data-list="square2c" data-fw="700">
+[data-fw="400"] { font-weight: 400; }
+[data-fw="500"] { font-weight: 500; }
+[data-fw="700"] { font-weight: 700; }
+[data-fw="900"] { font-weight: 900; }
