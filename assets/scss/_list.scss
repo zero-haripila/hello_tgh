@@ -67,22 +67,199 @@
   }
 }
 
-// --- 小さい■マーカーのリスト ---
-.square-list {
+// --- 図形マーカーのリスト ---
+// 記述例: <ul data-list="square2c">（図形名＋カラーコード）
+// 図形: circle / square / triangle / diamond
+// カラー: --c系のコード（0, 0b, 1, 2c, 4, 10 など）
+[data-list] {
+  --list-color: var(--c2c);
   list-style: none;
   margin-bottom: 16px;
 
   li {
+    position: relative;
     padding-left: 1.2em;
-    text-indent: -1.2em;
     line-height: 1.8;
 
     &::before {
-      content: "■";
-      margin-right: 0.6em;
-      font-size: 0.55em;
-      color: var(--c2c);
-      vertical-align: 0.15em;
+      content: "";
+      position: absolute;
+      left: 0.1em;
+      top: 0.62em;
+      width: 0.5em;
+      height: 0.5em;
+      background: var(--list-color);
     }
   }
 }
+[data-list^="circle"] li::before { border-radius: 50%; }
+[data-list^="diamond"] li::before { transform: rotate(45deg); }
+[data-list^="triangle"] li::before {
+  width: 0;
+  height: 0;
+  background: none;
+  border-left: 0.32em solid transparent;
+  border-right: 0.32em solid transparent;
+  border-bottom: 0.55em solid var(--list-color);
+}
+
+[data-list="circle0"] { --list-color: var(--c0); }
+[data-list="circle0b"] { --list-color: var(--c0b); }
+[data-list="circle0c"] { --list-color: var(--c0c); }
+[data-list="circle0d"] { --list-color: var(--c0d); }
+[data-list="circle0e"] { --list-color: var(--c0e); }
+[data-list="circle1"] { --list-color: var(--c1); }
+[data-list="circle1b"] { --list-color: var(--c1b); }
+[data-list="circle1c"] { --list-color: var(--c1c); }
+[data-list="circle1d"] { --list-color: var(--c1d); }
+[data-list="circle2"] { --list-color: var(--c2); }
+[data-list="circle2b"] { --list-color: var(--c2b); }
+[data-list="circle2c"] { --list-color: var(--c2c); }
+[data-list="circle2d"] { --list-color: var(--c2d); }
+[data-list="circle2e"] { --list-color: var(--c2e); }
+[data-list="circle2f"] { --list-color: var(--c2f); }
+[data-list="circle2g"] { --list-color: var(--c2g); }
+[data-list="circle3"] { --list-color: var(--c3); }
+[data-list="circle3b"] { --list-color: var(--c3b); }
+[data-list="circle3c"] { --list-color: var(--c3c); }
+[data-list="circle3d"] { --list-color: var(--c3d); }
+[data-list="circle4"] { --list-color: var(--c4); }
+[data-list="circle4b"] { --list-color: var(--c4b); }
+[data-list="circle4c"] { --list-color: var(--c4c); }
+[data-list="circle4d"] { --list-color: var(--c4d); }
+[data-list="circle4e"] { --list-color: var(--c4e); }
+[data-list="circle4f"] { --list-color: var(--c4f); }
+[data-list="circle5"] { --list-color: var(--c5); }
+[data-list="circle5b"] { --list-color: var(--c5b); }
+[data-list="circle5c"] { --list-color: var(--c5c); }
+[data-list="circle6"] { --list-color: var(--c6); }
+[data-list="circle6b"] { --list-color: var(--c6b); }
+[data-list="circle7"] { --list-color: var(--c7); }
+[data-list="circle7b"] { --list-color: var(--c7b); }
+[data-list="circle10"] { --list-color: var(--c10); }
+[data-list="circle10b"] { --list-color: var(--c10b); }
+[data-list="circle10c"] { --list-color: var(--c10c); }
+[data-list="circle10d"] { --list-color: var(--c10d); }
+[data-list="circle10e"] { --list-color: var(--c10e); }
+[data-list="circle10f"] { --list-color: var(--c10f); }
+[data-list="circle10g"] { --list-color: var(--c10g); }
+[data-list="square0"] { --list-color: var(--c0); }
+[data-list="square0b"] { --list-color: var(--c0b); }
+[data-list="square0c"] { --list-color: var(--c0c); }
+[data-list="square0d"] { --list-color: var(--c0d); }
+[data-list="square0e"] { --list-color: var(--c0e); }
+[data-list="square1"] { --list-color: var(--c1); }
+[data-list="square1b"] { --list-color: var(--c1b); }
+[data-list="square1c"] { --list-color: var(--c1c); }
+[data-list="square1d"] { --list-color: var(--c1d); }
+[data-list="square2"] { --list-color: var(--c2); }
+[data-list="square2b"] { --list-color: var(--c2b); }
+[data-list="square2c"] { --list-color: var(--c2c); }
+[data-list="square2d"] { --list-color: var(--c2d); }
+[data-list="square2e"] { --list-color: var(--c2e); }
+[data-list="square2f"] { --list-color: var(--c2f); }
+[data-list="square2g"] { --list-color: var(--c2g); }
+[data-list="square3"] { --list-color: var(--c3); }
+[data-list="square3b"] { --list-color: var(--c3b); }
+[data-list="square3c"] { --list-color: var(--c3c); }
+[data-list="square3d"] { --list-color: var(--c3d); }
+[data-list="square4"] { --list-color: var(--c4); }
+[data-list="square4b"] { --list-color: var(--c4b); }
+[data-list="square4c"] { --list-color: var(--c4c); }
+[data-list="square4d"] { --list-color: var(--c4d); }
+[data-list="square4e"] { --list-color: var(--c4e); }
+[data-list="square4f"] { --list-color: var(--c4f); }
+[data-list="square5"] { --list-color: var(--c5); }
+[data-list="square5b"] { --list-color: var(--c5b); }
+[data-list="square5c"] { --list-color: var(--c5c); }
+[data-list="square6"] { --list-color: var(--c6); }
+[data-list="square6b"] { --list-color: var(--c6b); }
+[data-list="square7"] { --list-color: var(--c7); }
+[data-list="square7b"] { --list-color: var(--c7b); }
+[data-list="square10"] { --list-color: var(--c10); }
+[data-list="square10b"] { --list-color: var(--c10b); }
+[data-list="square10c"] { --list-color: var(--c10c); }
+[data-list="square10d"] { --list-color: var(--c10d); }
+[data-list="square10e"] { --list-color: var(--c10e); }
+[data-list="square10f"] { --list-color: var(--c10f); }
+[data-list="square10g"] { --list-color: var(--c10g); }
+[data-list="triangle0"] { --list-color: var(--c0); }
+[data-list="triangle0b"] { --list-color: var(--c0b); }
+[data-list="triangle0c"] { --list-color: var(--c0c); }
+[data-list="triangle0d"] { --list-color: var(--c0d); }
+[data-list="triangle0e"] { --list-color: var(--c0e); }
+[data-list="triangle1"] { --list-color: var(--c1); }
+[data-list="triangle1b"] { --list-color: var(--c1b); }
+[data-list="triangle1c"] { --list-color: var(--c1c); }
+[data-list="triangle1d"] { --list-color: var(--c1d); }
+[data-list="triangle2"] { --list-color: var(--c2); }
+[data-list="triangle2b"] { --list-color: var(--c2b); }
+[data-list="triangle2c"] { --list-color: var(--c2c); }
+[data-list="triangle2d"] { --list-color: var(--c2d); }
+[data-list="triangle2e"] { --list-color: var(--c2e); }
+[data-list="triangle2f"] { --list-color: var(--c2f); }
+[data-list="triangle2g"] { --list-color: var(--c2g); }
+[data-list="triangle3"] { --list-color: var(--c3); }
+[data-list="triangle3b"] { --list-color: var(--c3b); }
+[data-list="triangle3c"] { --list-color: var(--c3c); }
+[data-list="triangle3d"] { --list-color: var(--c3d); }
+[data-list="triangle4"] { --list-color: var(--c4); }
+[data-list="triangle4b"] { --list-color: var(--c4b); }
+[data-list="triangle4c"] { --list-color: var(--c4c); }
+[data-list="triangle4d"] { --list-color: var(--c4d); }
+[data-list="triangle4e"] { --list-color: var(--c4e); }
+[data-list="triangle4f"] { --list-color: var(--c4f); }
+[data-list="triangle5"] { --list-color: var(--c5); }
+[data-list="triangle5b"] { --list-color: var(--c5b); }
+[data-list="triangle5c"] { --list-color: var(--c5c); }
+[data-list="triangle6"] { --list-color: var(--c6); }
+[data-list="triangle6b"] { --list-color: var(--c6b); }
+[data-list="triangle7"] { --list-color: var(--c7); }
+[data-list="triangle7b"] { --list-color: var(--c7b); }
+[data-list="triangle10"] { --list-color: var(--c10); }
+[data-list="triangle10b"] { --list-color: var(--c10b); }
+[data-list="triangle10c"] { --list-color: var(--c10c); }
+[data-list="triangle10d"] { --list-color: var(--c10d); }
+[data-list="triangle10e"] { --list-color: var(--c10e); }
+[data-list="triangle10f"] { --list-color: var(--c10f); }
+[data-list="triangle10g"] { --list-color: var(--c10g); }
+[data-list="diamond0"] { --list-color: var(--c0); }
+[data-list="diamond0b"] { --list-color: var(--c0b); }
+[data-list="diamond0c"] { --list-color: var(--c0c); }
+[data-list="diamond0d"] { --list-color: var(--c0d); }
+[data-list="diamond0e"] { --list-color: var(--c0e); }
+[data-list="diamond1"] { --list-color: var(--c1); }
+[data-list="diamond1b"] { --list-color: var(--c1b); }
+[data-list="diamond1c"] { --list-color: var(--c1c); }
+[data-list="diamond1d"] { --list-color: var(--c1d); }
+[data-list="diamond2"] { --list-color: var(--c2); }
+[data-list="diamond2b"] { --list-color: var(--c2b); }
+[data-list="diamond2c"] { --list-color: var(--c2c); }
+[data-list="diamond2d"] { --list-color: var(--c2d); }
+[data-list="diamond2e"] { --list-color: var(--c2e); }
+[data-list="diamond2f"] { --list-color: var(--c2f); }
+[data-list="diamond2g"] { --list-color: var(--c2g); }
+[data-list="diamond3"] { --list-color: var(--c3); }
+[data-list="diamond3b"] { --list-color: var(--c3b); }
+[data-list="diamond3c"] { --list-color: var(--c3c); }
+[data-list="diamond3d"] { --list-color: var(--c3d); }
+[data-list="diamond4"] { --list-color: var(--c4); }
+[data-list="diamond4b"] { --list-color: var(--c4b); }
+[data-list="diamond4c"] { --list-color: var(--c4c); }
+[data-list="diamond4d"] { --list-color: var(--c4d); }
+[data-list="diamond4e"] { --list-color: var(--c4e); }
+[data-list="diamond4f"] { --list-color: var(--c4f); }
+[data-list="diamond5"] { --list-color: var(--c5); }
+[data-list="diamond5b"] { --list-color: var(--c5b); }
+[data-list="diamond5c"] { --list-color: var(--c5c); }
+[data-list="diamond6"] { --list-color: var(--c6); }
+[data-list="diamond6b"] { --list-color: var(--c6b); }
+[data-list="diamond7"] { --list-color: var(--c7); }
+[data-list="diamond7b"] { --list-color: var(--c7b); }
+[data-list="diamond10"] { --list-color: var(--c10); }
+[data-list="diamond10b"] { --list-color: var(--c10b); }
+[data-list="diamond10c"] { --list-color: var(--c10c); }
+[data-list="diamond10d"] { --list-color: var(--c10d); }
+[data-list="diamond10e"] { --list-color: var(--c10e); }
+[data-list="diamond10f"] { --list-color: var(--c10f); }
+[data-list="diamond10g"] { --list-color: var(--c10g); }
