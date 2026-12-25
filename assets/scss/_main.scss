@@ -394,16 +394,6 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
         url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
     }
 
-    &::after {
-      content: "";
-      position: absolute;
-      right: -60px;
-      bottom: -60px;
-      width: 220px;
-      height: 220px;
-      border: 3px solid rgba($purple-deep, 0.35);
-      border-radius: 50%;
-    }
   }
   &__top {
     position: relative;
