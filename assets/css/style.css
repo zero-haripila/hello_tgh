@@ -158,7 +158,7 @@
   --marker_d1: linear-gradient(transparent 95%, var(--red-500) 30%);
   --marker_d2: linear-gradient(transparent 95%, var(--green-300) 30%);
   --marker_d3: linear-gradient(transparent 95%, var(--blue-500) 30%);
-  --marker_d4: linear-gradient(transparent 95%, var(--coral-500) 30%);
+  --marker_d4: linear-gradient(transparent 95%, #f39800 30%);
   --marker_d4b: linear-gradient(transparent 95%, var(--coral-700) 30%);
   --marker_d5: linear-gradient(transparent 95%, var(--purple-500) 30%);
   --marker_d5b: linear-gradient(transparent 95%, var(--blue-600) 30%);
@@ -1264,7 +1264,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   color: var(--c3);
 }
 [data-marker^=c][data-marker=c4] {
-  color: var(--c4b);
+  color: #f39800;
 }
 [data-marker^=c][data-marker=c4b] {
   color: var(--c4b);
@@ -1297,7 +1297,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   background: var(--marker_d3);
 }
 [data-marker^=d][data-marker=d4] {
-  color: var(--c4b);
+  color: #f39800;
   background: var(--marker_d4);
 }
 [data-marker^=d][data-marker=d4b] {
