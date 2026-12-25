@@ -22,6 +22,17 @@
   --green-800: #000a00;
   --green-900: #000500;
   --green-950: #000500;
+  --goblin-50: #a3d7b5;
+  --goblin-100: #88cc9f;
+  --goblin-200: #6dc089;
+  --goblin-300: #52b574;
+  --goblin-400: #449d62;
+  --goblin-500: #388251;
+  --goblin-600: #2c6740;
+  --goblin-700: #214c2f;
+  --goblin-800: #15311f;
+  --goblin-900: #0a160e;
+  --goblin-950: #020402;
   --blue-50: #fafbff;
   --blue-100: #d4dfff;
   --blue-200: #acc1ff;
@@ -121,6 +132,7 @@
   --c2a: #006400;
   --c2b: #00a000;
   --c2c: #00dc00;
+  --c2d: #88cc9f;
   --c3a: #002eb9;
   --c3b: #3366ff;
   --c3c: #84a2ff;
@@ -357,7 +369,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   max-height: 100dvh;
   padding: calc(10px + env(safe-area-inset-top)) 24px 48px;
   background: #fff8ec;
-  border-radius: 0 0 50% 50% / 0 0 40px 40px;
+  border-radius: 0 0 50% 50%/0 0 40px 40px;
   box-shadow: 0 12px 32px rgba(20, 16, 31, 0.18);
   overflow-y: auto;
   transform: translateY(-105%);
@@ -471,13 +483,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   opacity: 1;
 }
 .side-hero__slide--1 {
-  background: url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+  background: url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
 }
 .side-hero__slide--2 {
-  background: url("../images/tgh_hero_a.jpg") 88% center / cover no-repeat;
+  background: url("../images/tgh_hero_a.jpg") 88% center/cover no-repeat;
 }
 .side-hero__slide--3 {
-  background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
+  background: url("../images/tgh_hero_e.jpg") 65% 100%/auto 118% no-repeat;
 }
 .side-hero__logo {
   position: absolute;
@@ -581,11 +593,11 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-radius: 0;
   color: #1b1530;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
 }
-@media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
+@media (max-width: 767px) and (min-aspect-ratio: 3/2) {
   .hero__visual {
-    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
+    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
   }
 }
 .hero__top {
@@ -662,10 +674,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-color: rgba(67, 44, 122, 0.6);
 }
 .practice-card__visual--sat {
-  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55%/cover no-repeat;
 }
 .practice-card__visual--night {
-  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20%/cover no-repeat;
 }
 .practice-card__detail {
   width: calc(100% - 40px);
@@ -712,7 +724,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   height: 170px;
   margin-bottom: 26px;
   border-radius: 6px;
-  background: url("../images/rc_kouikikouen_d.jpg") center 42% / cover no-repeat;
+  background: url("../images/rc_kouikikouen_d.jpg") center 42%/cover no-repeat;
 }
 .cta__lead {
   margin-bottom: 26px;
@@ -1616,6 +1628,4 @@ h1, h2, h3, h4, h5, p, dl, dd {
 
 [data-fw="900"] {
   font-weight: 900;
-}
-
-/*# sourceMappingURL=style.css.map */
+}/*# sourceMappingURL=style.css.map */
