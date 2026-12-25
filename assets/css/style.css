@@ -11,28 +11,17 @@
   --red-800: #a70d0d;
   --red-900: #810a0a;
   --red-950: #5b0707;
-  --green-50: #56de8b;
-  --green-100: #3ad877;
-  --green-200: #28c966;
-  --green-300: #22ac58;
-  --green-400: #1d9049;
-  --green-500: #17743b;
-  --green-600: #11582d;
-  --green-700: #0c3c1e;
-  --green-800: #061f10;
-  --green-900: #010402;
-  --green-950: #010402;
-  --emerald-50: #fbfefc;
-  --emerald-100: #e7f8ea;
-  --emerald-200: #caefd1;
-  --emerald-300: #ace6b7;
-  --emerald-400: #8fde9e;
-  --emerald-500: #71d584;
-  --emerald-600: #53cc6a;
-  --emerald-700: #39c053;
-  --emerald-800: #30a346;
-  --emerald-900: #278539;
-  --emerald-950: #1f682d;
+  --green-50: #00f900;
+  --green-100: #00dc00;
+  --green-200: #00be00;
+  --green-300: #00a000;
+  --green-400: #008200;
+  --green-500: #006400;
+  --green-600: #004600;
+  --green-700: #002800;
+  --green-800: #000a00;
+  --green-900: #000500;
+  --green-950: #000500;
   --blue-50: #fafbff;
   --blue-100: #d4dfff;
   --blue-200: #acc1ff;
@@ -55,17 +44,6 @@
   --coral-800: #df3c00;
   --coral-900: #b93200;
   --coral-950: #942800;
-  --old-lace-50: #fffdfa;
-  --old-lace-100: #fffdfa;
-  --old-lace-200: #fffdfa;
-  --old-lace-300: #fffdfa;
-  --old-lace-400: #fffdfa;
-  --old-lace-500: #fff7e8;
-  --old-lace-600: #ffefd2;
-  --old-lace-700: #ffe8bc;
-  --old-lace-800: #ffe0a5;
-  --old-lace-900: #ffd88f;
-  --old-lace-950: #ffd079;
   --yellow-50: #ffffcc;
   --yellow-100: #ffffa3;
   --yellow-200: #ffff7a;
@@ -140,18 +118,16 @@
   --c1b: #f36464;
   --c1c: #f9afaf;
   --c1d: #fffafa;
-  --c2a: #17743b;
+  --c2a: #006400;
   --c2b: #00a000;
   --c2c: #00dc00;
-  --c2d: #e7f8ea;
-  --c2e: #caefd1;
   --c3a: #002eb9;
   --c3b: #3366ff;
   --c3c: #84a2ff;
   --c4a: #ff7f50;
   --c4b: #ff4805;
-  --c4c: #df3c00;
-  --c4d: #fff7e8;
+  --c4c: #b93200;
+  --c4d: #ffd1c0;
   --c5a: #ffff00;
   --c5b: #858500;
   --c5c: #ffffa3;
@@ -168,22 +144,22 @@
   --marker_a1: linear-gradient(transparent 30%, var(--red-100) 90%);
   --marker_a2: linear-gradient(transparent 30%, var(--green-50) 90%);
   --marker_a3: linear-gradient(transparent 30%, var(--blue-200) 90%);
-  --marker_a4: linear-gradient(transparent 30%, var(--yellow-200) 90%);
-  --marker_a4b: linear-gradient(transparent 30%, var(--yellow-300) 90%);
+  --marker_a4: linear-gradient(transparent 30%, var(--coral-200) 90%);
+  --marker_a4b: linear-gradient(transparent 30%, var(--coral-300) 90%);
   --marker_a5: linear-gradient(transparent 30%, var(--purple-50) 90%);
   --marker_a5b: linear-gradient(transparent 30%, var(--blue-300) 90%);
   --marker_b1: linear-gradient(transparent 60%, var(--red-100) 90%);
   --marker_b2: linear-gradient(transparent 60%, var(--green-50) 90%);
   --marker_b3: linear-gradient(transparent 60%, var(--blue-200) 90%);
-  --marker_b4: linear-gradient(transparent 60%, var(--yellow-200) 90%);
-  --marker_b4b: linear-gradient(transparent 60%, var(--yellow-300) 90%);
+  --marker_b4: linear-gradient(transparent 60%, var(--coral-200) 90%);
+  --marker_b4b: linear-gradient(transparent 60%, var(--coral-300) 90%);
   --marker_b5: linear-gradient(transparent 50%, var(--purple-50) 90%);
   --marker_b5b: linear-gradient(transparent 65%, var(--blue-300) 90%);
   --marker_d1: linear-gradient(transparent 95%, var(--red-500) 30%);
   --marker_d2: linear-gradient(transparent 95%, var(--green-300) 30%);
   --marker_d3: linear-gradient(transparent 95%, var(--blue-500) 30%);
   --marker_d4: linear-gradient(transparent 95%, var(--coral-500) 30%);
-  --marker_d4b: linear-gradient(transparent 95%, var(--yellow-600) 30%);
+  --marker_d4b: linear-gradient(transparent 95%, var(--coral-700) 30%);
   --marker_d5: linear-gradient(transparent 95%, var(--purple-500) 30%);
   --marker_d5b: linear-gradient(transparent 95%, var(--blue-600) 30%);
   --marker_d7: linear-gradient(transparent 95%, var(--c7a) 30%);
@@ -381,7 +357,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   max-height: 100dvh;
   padding: calc(10px + env(safe-area-inset-top)) 24px 48px;
   background: #fff8ec;
-  border-radius: 0 0 50% 50%/0 0 40px 40px;
+  border-radius: 0 0 50% 50% / 0 0 40px 40px;
   box-shadow: 0 12px 32px rgba(20, 16, 31, 0.18);
   overflow-y: auto;
   transform: translateY(-105%);
@@ -495,13 +471,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   opacity: 1;
 }
 .side-hero__slide--1 {
-  background: url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
+  background: url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
 }
 .side-hero__slide--2 {
-  background: url("../images/tgh_hero_a.jpg") 88% center/cover no-repeat;
+  background: url("../images/tgh_hero_a.jpg") 88% center / cover no-repeat;
 }
 .side-hero__slide--3 {
-  background: url("../images/tgh_hero_e.jpg") 65% 100%/auto 118% no-repeat;
+  background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
 }
 .side-hero__logo {
   position: absolute;
@@ -605,11 +581,11 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-radius: 0;
   color: #1b1530;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
+  background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
 }
-@media (max-width: 767px) and (min-aspect-ratio: 3/2) {
+@media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
   .hero__visual {
-    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
+    background: linear-gradient(180deg, rgba(255, 248, 236, 0) 42%, rgba(255, 248, 236, 0.88) 78%, rgba(255, 248, 236, 0.96) 100%), url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
   }
 }
 .hero__top {
@@ -686,10 +662,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-color: rgba(67, 44, 122, 0.6);
 }
 .practice-card__visual--sat {
-  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
 }
 .practice-card__visual--night {
-  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
 }
 .practice-card__detail {
   width: calc(100% - 40px);
@@ -736,7 +712,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   height: 170px;
   margin-bottom: 26px;
   border-radius: 6px;
-  background: url("../images/rc_kouikikouen_d.jpg") center 42%/cover no-repeat;
+  background: url("../images/rc_kouikikouen_d.jpg") center 42% / cover no-repeat;
 }
 .cta__lead {
   margin-bottom: 26px;
@@ -798,8 +774,8 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__header {
   margin-bottom: 20px;
   padding: 28px 16px 12px;
-  background: var(--c2d);
-  border: 1px solid var(--c2e);
+  background: var(--c2g);
+  border: 1px solid var(--c2f);
   border-radius: 10px;
 }
 .practice-menu__header .practice-card__detail {
@@ -807,10 +783,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   margin: 8px 4px 0;
 }
 .practice-menu__header .practice-card__detail th, .practice-menu__header .practice-card__detail td {
-  border-bottom-color: var(--c2d);
+  border-bottom-color: var(--c2f);
 }
 .practice-menu__header .practice-card__detail th {
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__header .practice-card__detail th::after {
   content: "：";
@@ -840,7 +816,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__chart {
   margin-bottom: 16px;
   padding: 24px 14px 14px;
-  background: var(--c2d);
+  background: var(--c2g);
   border: 1px solid var(--c2f);
   border-radius: 10px;
 }
@@ -864,7 +840,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   justify-content: center;
   width: 100%;
   height: 55%;
-  background: var(--c2a);
+  background: var(--c2);
   border-radius: 6px 6px 0 0;
   color: #ffffff;
   font-size: 0.85rem;
@@ -877,13 +853,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__callout {
   margin-bottom: 16px;
   padding: 20px 18px 6px;
-  background: var(--c2d);
-  border-left: 4px solid var(--c2a);
+  background: var(--c2g);
+  border-left: 4px solid var(--c2);
   border-radius: 6px;
 }
 .practice-menu__callout--lt {
   background: var(--c4d);
-  border-left-color: var(--c4a);
+  border-left-color: var(--c4c);
 }
 .practice-menu__table {
   width: 100%;
@@ -1052,11 +1028,11 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__en {
   text-align: center;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__title {
   text-align: center;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__kind {
   margin-bottom: 10px;
@@ -1064,7 +1040,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.3em;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__menu {
   margin-bottom: 8px;
@@ -1072,7 +1048,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.3;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__menu--event {
   font-size: 1.4rem;
@@ -1082,7 +1058,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__total {
   text-align: center;
@@ -1092,7 +1068,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__total_2 {
   text-align: center;
   font-size: 0.9rem;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__heading {
   margin: 36px 0 14px;
@@ -1101,13 +1077,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.5;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__sub {
   margin: 24px 0 10px;
   font-size: 1rem;
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__points {
   margin-bottom: 16px;
@@ -1117,7 +1093,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__points dt {
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__points dd {
   line-height: 1.8;
@@ -1127,14 +1103,14 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__bar-label {
   margin: 8px 0 2px;
   text-align: center;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__bar--lt .practice-menu__bar-label {
   color: var(--c4b);
@@ -1147,7 +1123,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__callout-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--c2a);
+  color: var(--c6a);
 }
 .practice-menu__callout--lt .practice-menu__callout-title {
   color: var(--c4b);
@@ -1288,7 +1264,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   color: var(--c3);
 }
 [data-marker^=c][data-marker=c4] {
-  color: var(--c4);
+  color: var(--c4b);
 }
 [data-marker^=c][data-marker=c4b] {
   color: var(--c4b);
@@ -1321,7 +1297,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   background: var(--marker_d3);
 }
 [data-marker^=d][data-marker=d4] {
-  color: var(--c4);
+  color: var(--c4b);
   background: var(--marker_d4);
 }
 [data-marker^=d][data-marker=d4b] {
@@ -1640,4 +1616,6 @@ h1, h2, h3, h4, h5, p, dl, dd {
 
 [data-fw="900"] {
   font-weight: 900;
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */
