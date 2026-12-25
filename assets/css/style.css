@@ -786,7 +786,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-bottom-color: var(--c2f);
 }
 .practice-menu__header .practice-card__detail th {
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__header .practice-card__detail th::after {
   content: "：";
@@ -805,7 +805,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-bottom-color: var(--c2f);
 }
 .practice-menu__summary .practice-card__detail th {
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__summary .practice-card__detail th::after {
   content: "：";
@@ -873,7 +873,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-bottom: 1px solid var(--c10c);
 }
 .practice-menu__table th {
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__table--phase {
   text-align: left;
@@ -1032,7 +1032,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__title {
   text-align: center;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__kind {
   margin-bottom: 10px;
@@ -1040,7 +1040,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.3em;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__menu {
   margin-bottom: 8px;
@@ -1048,7 +1048,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.3;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__menu--event {
   font-size: 1.4rem;
@@ -1058,7 +1058,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__total {
   text-align: center;
@@ -1068,7 +1068,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__total_2 {
   text-align: center;
   font-size: 0.9rem;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__heading {
   margin: 36px 0 14px;
@@ -1077,13 +1077,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.5;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__sub {
   margin: 24px 0 10px;
   font-size: 1rem;
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__points {
   margin-bottom: 16px;
@@ -1093,7 +1093,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 .practice-menu__points dt {
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__points dd {
   line-height: 1.8;
@@ -1103,14 +1103,14 @@ h1, h2, h3, h4, h5, p, dl, dd {
   text-align: center;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__bar-label {
   margin: 8px 0 2px;
   text-align: center;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__bar--lt .practice-menu__bar-label {
   color: var(--c4b);
@@ -1123,7 +1123,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .practice-menu__callout-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--c2c);
+  color: var(--c6a);
 }
 .practice-menu__callout--lt .practice-menu__callout-title {
   color: var(--c4b);

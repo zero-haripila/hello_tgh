@@ -587,7 +587,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 
       th, td { border-bottom-color: var(--c2f); }
       th {
-        color: var(--c2c);
+        color: var(--c6a);
         &::after { content: "："; }
       }
     }
@@ -604,7 +604,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 
       th, td { border-bottom-color: var(--c2f); }
       th {
-        color: var(--c2c);
+        color: var(--c6a);
         &::after { content: "："; }
       }
     }
@@ -670,7 +670,7 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
       padding: 8px 4px;
       border-bottom: 1px solid var(--c10c);
     }
-    th { color: var(--c2c); }
+    th { color: var(--c6a); }
 
     &--phase {
       text-align: left;
