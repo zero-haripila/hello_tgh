@@ -106,3 +106,33 @@
   &[data-marker="d5b"] { color: var(--c5b); background: var(--marker_d5b); }
   &[data-marker="d7"] { color: var(--c7); background: var(--marker_d7); }
 }
+
+// --- 試用マーカー（カラーは --red-500 のみ） ---
+// e: 波線 / f: 囲み / g: 背景ベタ塗り / h: 左バー / i: 二重線 / j: 点線下線
+[data-marker="e1"] {
+  text-decoration: underline wavy var(--red-500) 2px;
+  text-underline-offset: 4px;
+}
+[data-marker="f1"] {
+  padding: 0.1em 0.4em;
+  border: 2px solid var(--red-500);
+  border-radius: 6px;
+}
+[data-marker="g1"] {
+  padding: 0.1em 0.4em;
+  background: var(--red-500);
+  color: var(--white-50);
+  border-radius: 4px;
+}
+[data-marker="h1"] {
+  padding-left: 0.5em;
+  border-left: 4px solid var(--red-500);
+}
+[data-marker="i1"] {
+  text-decoration: underline double var(--red-500) 2px;
+  text-underline-offset: 4px;
+}
+[data-marker="j1"] {
+  text-decoration: underline dotted var(--red-500) 2px;
+  text-underline-offset: 4px;
+}
