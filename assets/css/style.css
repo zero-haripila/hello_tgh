@@ -810,7 +810,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-bottom-color: var(--c2d);
 }
 .practice-menu__header .practice-card__detail th {
-  color: var(--c6a);
+  color: var(--c2a);
 }
 .practice-menu__header .practice-card__detail th::after {
   content: "：";
