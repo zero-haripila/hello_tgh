@@ -422,12 +422,12 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 @media (min-width: 1024px) {
   .layout {
-    grid-template-columns: minmax(0, 1fr) 420px 280px;
+    grid-template-columns: minmax(0, 1fr) 375px 280px;
   }
 }
 @media (min-width: 1280px) {
   .layout {
-    grid-template-columns: minmax(0, 1fr) 420px 300px;
+    grid-template-columns: minmax(0, 1fr) 375px 300px;
   }
 }
 

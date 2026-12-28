@@ -221,11 +221,11 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
   @include lg {
     // 右カラムはナビに必要な幅で固定し、余った幅は左ヒーローへ回す
-    grid-template-columns: minmax(0, 1fr) 420px 280px;
+    grid-template-columns: minmax(0, 1fr) 375px 280px;
   }
   @include xl {
-    // 例）1280px時：左520px＋余白20px＋中央420px＋余白20px＋右300px
-    grid-template-columns: minmax(0, 1fr) 420px 300px;
+    // 例）1280px時：左520px＋余白20px＋中央375px＋余白20px＋右300px
+    grid-template-columns: minmax(0, 1fr) 375px 300px;
   }
 }
 
