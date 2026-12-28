@@ -679,3 +679,36 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     }
   }
 }
+
+// memo: guide 練習会紹介（C案：画像左・本文右）
+.guide-practice {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 24px;
+
+  &__visual {
+    flex: none;
+    width: 140px;
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background: var(--c10b);
+    color: var(--c0b);
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+  &__body {
+    min-width: 0;
+  }
+  &__tag {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 999px;
+    background: var(--c4b);
+    color: var(--c10z);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+}
