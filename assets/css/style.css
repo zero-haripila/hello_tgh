@@ -903,6 +903,9 @@ h1, h2, h3, h4, h5, p, dl, dd {
 .guide-practice__body {
   min-width: 0;
 }
+.guide-practice__body .practice-menu__sub {
+  margin: 0 0 8px;
+}
 .guide-practice__tag {
   display: inline-block;
   margin-bottom: 8px;
