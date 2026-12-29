@@ -356,6 +356,13 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
 
 // memo: ヒーロー（中央メイン）
 .hero {
+  // トップ：375x480画像をピッタリ表示
+  &:not(.hero--sub) &__visual {
+    aspect-ratio: 375 / 480;
+    min-height: 0;
+    padding: 0;
+    background-size: 100% 100%;
+  }
   // 下層ページ用：トップページの半分の高さ
   &--sub &__visual {
     min-height: 31svh;
@@ -383,15 +390,13 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     // coverだと縦方向に余りが出ず位置指定が効かない（空が半分を占める）ため、
     // 左スライド3枚目と同じく少し拡大して下寄せし、人物を上に持ってくる
     background:
-      linear-gradient(180deg, rgba($cream, 0) 100%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
-      url("../images/tgh_hero_sp_a.jpg") 100% center / cover no-repeat;
+      url("../images/tgh_hero_sp_a.jpg") center / cover no-repeat;
 
     // スマホ横向きなど横に長い表示では拡大分でも横幅が足りなくなるためcoverに戻す
     // （その場合は縦に余りが出るので下寄せで人物は上に来る）
     @media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
       background:
-        linear-gradient(180deg, rgba($cream, 0) 42%, rgba($cream, 0.88) 78%, rgba($cream, 0.96) 100%),
-        url("../images/tgh_hero_sp_a.jpg") 88% center / cover no-repeat;
+        url("../images/tgh_hero_sp_a.jpg") center / cover no-repeat;
     }
 
   }
