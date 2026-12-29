@@ -900,6 +900,12 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-size: 0.8rem;
   font-weight: 700;
 }
+.guide-practice__visual--sat {
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
+}
+.guide-practice__visual--night {
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
+}
 .guide-practice__body {
   min-width: 0;
 }
