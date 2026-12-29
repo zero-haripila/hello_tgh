@@ -280,3 +280,10 @@
 .information {
   &__text { margin-bottom: 14px; }
 }
+
+// memo: h1ヒーロー画像（表示位置に影響しないようリセット）
+h1.hero__visual {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+}
