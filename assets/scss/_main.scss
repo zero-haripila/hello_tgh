@@ -422,9 +422,12 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   }
   &__copy { position: relative; z-index: 1; }
   &__lead {
-    padding: 12px 22px 8px;
-
-    p { margin-bottom: 22px; }
+    background-color: var(--c6a);
+    padding: 20px;
+    p { 
+      font-size: 0.85rem;
+      color: var(--c10a);
+      margin-bottom: 5px; }
   }
   &__actions {
     display: grid;
