@@ -561,6 +561,9 @@ h1, h2, h3, h4, h5, p, dl, dd {
   padding: 0;
   background-size: 100% 100%;
 }
+.hero--sat .hero__visual {
+  background-image: url("../images/tgh_hero_d.jpg");
+}
 .hero--sub .hero__visual {
   min-height: 31svh;
 }
