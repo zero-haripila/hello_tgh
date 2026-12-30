@@ -363,6 +363,10 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
     padding: 0;
     background-size: 100% 100%;
   }
+  // 年末走り納め専用ヒーロー
+  &--year-end &__visual {
+    background-image: url("../images/tgh_hero_d.jpg");
+  }
   // 下層ページ用：トップページの半分の高さ
   &--sub &__visual {
     min-height: 31svh;
