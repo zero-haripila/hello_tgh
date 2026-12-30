@@ -22,17 +22,6 @@
   --green-800: #000a00;
   --green-900: #000500;
   --green-950: #000500;
-  --mint-green-50: #fbfefb;
-  --mint-green-100: #fbfefb;
-  --mint-green-200: #e5fbe5;
-  --mint-green-300: #c9f7c9;
-  --mint-green-400: #acf2ac;
-  --mint-green-500: #90ee90;
-  --mint-green-600: #74ea74;
-  --mint-green-700: #57e557;
-  --mint-green-800: #3be13b;
-  --mint-green-900: #21da21;
-  --mint-green-950: #1dbe1d;
   --blue-50: #fafbff;
   --blue-100: #d4dfff;
   --blue-200: #acc1ff;
@@ -132,7 +121,6 @@
   --c2a: #006400;
   --c2b: #00a000;
   --c2c: #00dc00;
-  --c2d: #e5fbe5;
   --c3a: #002eb9;
   --c3b: #3366ff;
   --c3c: #84a2ff;
@@ -145,8 +133,7 @@
   --c5c: #ffffa3;
   --c6a: #9932cc;
   --c6b: #4f1a6a;
-  --c6c: #ba73dd;
-  --c6d: #dab4ed;
+  --c6c: #dab4ed;
   --c7a: #ff2391;
   --c7b: #ff69b4;
   --c7c: #ffafd7;
@@ -154,26 +141,26 @@
   --c10b: #e8e8e8;
   --c10c: #c9c9c9;
   --c10z: #ffffff;
-  --marker_a1: linear-gradient(transparent 30%, #ffc9c9 90%);
-  --marker_a2: linear-gradient(transparent 30%, #d8f5a2 90%);
-  --marker_a3: linear-gradient(transparent 30%, #a5d8ff 90%);
-  --marker_a4: linear-gradient(transparent 30%, #ffe066 90%);
+  --marker_a1: linear-gradient(transparent 30%, var(--red-100) 90%);
+  --marker_a2: linear-gradient(transparent 30%, var(--green-50) 90%);
+  --marker_a3: linear-gradient(transparent 30%, var(--blue-200) 90%);
+  --marker_a4: linear-gradient(transparent 30%, #f39800 90%);
   --marker_a4b: linear-gradient(transparent 30%, var(--coral-300) 90%);
-  --marker_a5: linear-gradient(transparent 30%, #9932cc 90%);
+  --marker_a5: linear-gradient(transparent 30%, var(--purple-50) 90%);
   --marker_a5b: linear-gradient(transparent 30%, var(--blue-300) 90%);
-  --marker_b1: linear-gradient(transparent 60%, #ffc9c9 90%);
-  --marker_b2: linear-gradient(transparent 60%, #d8f5a2 90%);
-  --marker_b3: linear-gradient(transparent 60%, #a5d8ff 90%);
-  --marker_b4: linear-gradient(transparent 60%, #ffe066 90%);
+  --marker_b1: linear-gradient(transparent 60%, var(--red-100) 90%);
+  --marker_b2: linear-gradient(transparent 60%, var(--green-50) 90%);
+  --marker_b3: linear-gradient(transparent 60%, var(--blue-200) 90%);
+  --marker_b4: linear-gradient(transparent 60%, #f39800 90%);
   --marker_b4b: linear-gradient(transparent 60%, var(--coral-300) 90%);
-  --marker_b5: linear-gradient(transparent 50%, #9932cc 90%);
+  --marker_b5: linear-gradient(transparent 50%, var(--purple-50) 90%);
   --marker_b5b: linear-gradient(transparent 65%, var(--blue-300) 90%);
-  --marker_d1: linear-gradient(transparent 95%, #ffc9c9 30%);
-  --marker_d2: linear-gradient(transparent 95%, #d8f5a2 30%);
-  --marker_d3: linear-gradient(transparent 95%, #a5d8ff 30%);
-  --marker_d4: linear-gradient(transparent 95%, #ffe066 30%);
+  --marker_d1: linear-gradient(transparent 95%, var(--red-500) 30%);
+  --marker_d2: linear-gradient(transparent 95%, var(--green-300) 30%);
+  --marker_d3: linear-gradient(transparent 95%, var(--blue-500) 30%);
+  --marker_d4: linear-gradient(transparent 95%, #f39800 30%);
   --marker_d4b: linear-gradient(transparent 95%, var(--coral-700) 30%);
-  --marker_d5: linear-gradient(transparent 95%, #9932cc 30%);
+  --marker_d5: linear-gradient(transparent 95%, var(--purple-500) 30%);
   --marker_d5b: linear-gradient(transparent 95%, var(--blue-600) 30%);
   --marker_d7: linear-gradient(transparent 95%, var(--c7a) 30%);
 }
@@ -370,7 +357,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   max-height: 100dvh;
   padding: calc(10px + env(safe-area-inset-top)) 24px 48px;
   background: #fff8ec;
-  border-radius: 0 0 50% 50%/0 0 40px 40px;
+  border-radius: 0 0 50% 50% / 0 0 40px 40px;
   box-shadow: 0 12px 32px rgba(20, 16, 31, 0.18);
   overflow-y: auto;
   transform: translateY(-105%);
@@ -484,13 +471,13 @@ h1, h2, h3, h4, h5, p, dl, dd {
   opacity: 1;
 }
 .side-hero__slide--1 {
-  background: url("../images/tgh_hero_b.jpg") 88% center/cover no-repeat;
+  background: url("../images/tgh_hero_b.jpg") 88% center / cover no-repeat;
 }
 .side-hero__slide--2 {
-  background: url("../images/tgh_hero_a.jpg") 88% center/cover no-repeat;
+  background: url("../images/tgh_hero_a.jpg") 88% center / cover no-repeat;
 }
 .side-hero__slide--3 {
-  background: url("../images/tgh_hero_e.jpg") 65% 100%/auto 118% no-repeat;
+  background: url("../images/tgh_hero_e.jpg") 65% 100% / auto 118% no-repeat;
 }
 .side-hero__logo {
   position: absolute;
@@ -569,13 +556,16 @@ h1, h2, h3, h4, h5, p, dl, dd {
 }
 
 .hero:not(.hero--sub) .hero__visual {
-  aspect-ratio: 375/480;
+  aspect-ratio: 375 / 480;
   min-height: 0;
   padding: 0;
   background-size: 100% 100%;
 }
 .hero--year-end .hero__visual {
   background-image: url("../images/tgh_hero_d.jpg");
+}
+.hero--sat .hero__visual {
+  background-image: url("../images/rc_ooshiba_suimon_c.jpg");
 }
 .hero--sub .hero__visual {
   min-height: 31svh;
@@ -603,11 +593,11 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-radius: 0;
   color: #1b1530;
   overflow: hidden;
-  background: url("../images/tgh_hero_sp_a.jpg") center/cover no-repeat;
+  background: url("../images/tgh_hero_sp_a.jpg") center / cover no-repeat;
 }
-@media (max-width: 767px) and (min-aspect-ratio: 3/2) {
+@media (max-width: 767px) and (min-aspect-ratio: 3 / 2) {
   .hero__visual {
-    background: url("../images/tgh_hero_sp_a.jpg") center/cover no-repeat;
+    background: url("../images/tgh_hero_sp_a.jpg") center / cover no-repeat;
   }
 }
 .hero__top {
@@ -687,10 +677,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   border-color: rgba(67, 44, 122, 0.6);
 }
 .practice-card__visual--sat {
-  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
 }
 .practice-card__visual--night {
-  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
 }
 .practice-card__detail {
   width: calc(100% - 40px);
@@ -737,7 +727,7 @@ h1, h2, h3, h4, h5, p, dl, dd {
   height: 170px;
   margin-bottom: 26px;
   border-radius: 6px;
-  background: url("../images/rc_kouikikouen_d.jpg") center 42%/cover no-repeat;
+  background: url("../images/rc_kouikikouen_d.jpg") center 42% / cover no-repeat;
 }
 .cta__lead {
   margin-bottom: 26px;
@@ -926,10 +916,10 @@ h1, h2, h3, h4, h5, p, dl, dd {
   font-weight: 700;
 }
 .guide-practice__visual--sat {
-  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_c.jpg") center 55% / cover no-repeat;
 }
 .guide-practice__visual--night {
-  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20%/cover no-repeat;
+  background: url("../images/rc_ooshiba_suimon_d.jpg") center 20% / cover no-repeat;
 }
 .guide-practice__body {
   min-width: 0;
@@ -1652,4 +1642,6 @@ h1.hero__visual {
 
 [data-fw="900"] {
   font-weight: 900;
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */

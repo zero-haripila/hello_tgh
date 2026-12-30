@@ -367,6 +367,10 @@ h1, h2, h3, h4, h5, p, dl, dd { margin: 0; }
   &--year-end &__visual {
     background-image: url("../images/tgh_hero_d.jpg");
   }
+  // 土曜練習会専用ヒーロー
+  &--sat &__visual {
+    background-image: url("../images/rc_ooshiba_suimon_c.jpg");
+  }
   // 下層ページ用：トップページの半分の高さ
   &--sub &__visual {
     min-height: 31svh;
